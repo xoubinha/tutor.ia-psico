@@ -1,0 +1,34 @@
+X|110|El DSM-5 describe el TDAH como:|Un trastorno del neurodesarrollo sin causa específica identificada|Una disfunción cerebral mínima|Un trastorno neurocognitivo debido a una mayor actividad metabólica cerebral asociada fundamentalmente al hemisferio derecho|«Disfunción cerebral mínima» es un término de los años 60, hoy en desuso.
+X|112|A la hora de explicar el TDAH, el modelo propuesto por Barkley (1997) subraya:|La falta de inhibición conductual|La alta frecuencia electrofisiológica de las ondas alfa y beta|Los niveles elevados de noradrenalina y dopamina en las personas afectadas por este trastorno|El déficit de inhibición afecta jerárquicamente al resto de las funciones ejecutivas.
+X|114|En general, se considera que el modelo más adecuado para explicar el TDAH es el:|Biopsicosocial|Biológico|Neuroanatómico|La etiopatogenia es multifactorial y las teorías son complementarias.
+X|116|Según el DSM-5, ¿cuál de los siguientes criterios es esencial para diagnosticar TDAH?|Que los síntomas deben manifestarse en dos o más contextos|Que la sintomatología aparezca antes de los 3 años|Que las manifestaciones sintomatológicas deben durar al menos un mes|Así se reducen los falsos positivos. La edad límite de inicio es 12 años.
+X|118|El DSM-5 ubica al TDAH dentro de la categoría de:|Trastornos del neurodesarrollo|Disfunciones cerebrales mínimas|Trastornos neurocognitivos|Lo separa del comportamiento perturbador, con el que estaba en el DSM-IV.
+X|120|Generalmente, en el diagnóstico del TDAH encontramos:|Más síntomas de inatención en las niñas en comparación con los niños|Más síntomas de inatención en los niños en comparación con las niñas|Que las niñas presentan más síntomas de hiperactividad-impulsividad que los niños|Por eso ellas podrían estar infradiagnosticadas.
+Q|72|A partir de los 17 años, el número mínimo de síntomas de inatención o de hiperactividad-impulsividad es:|5|6|4|En niños se exigen 6.
+Q|74|En el DSM-5, algunos síntomas del TDAH deben estar presentes antes de los:|12 años|7 años|3 años|En el DSM-IV el límite eran 7 años.
+Q|75|El DSM-5 habla de «presentaciones» en vez de «subtipos» para indicar que:|pueden cambiar a lo largo del desarrollo|son categorías fijas desde la infancia|solo se aplican a la población adulta|Son inatenta, hiperactiva-impulsiva y combinada.
+Q|74|A diferencia del DSM-IV, el DSM-5 permite diagnosticar el TDAH junto con:|el TEA|un trastorno psicótico en curso|una intoxicación por sustancias|Los síntomas no pueden darse solo durante un trastorno psicótico.
+Q|78|La presentación más frecuente del TDAH es la:|combinada|inatenta|hiperactiva-impulsiva|Le sigue la inatenta. La hiperactiva-impulsiva es muy infrecuente.
+Q|78|La prevalencia del TDAH en adultos, respecto a la de los niños, es:|menor|mayor|igual|En torno al 2,5 % en adultos y al 5 % en niños.
+Q|79|Con la edad, los síntomas de TDAH que más estables se mantienen son los de:|inatención|hiperactividad|impulsividad|La que más disminuye es la hiperactividad.
+Q|81|El trastorno que con más frecuencia acompaña a la presentación combinada en niños es el:|negativista desafiante|depresivo mayor|obsesivo-compulsivo|Lo presentan la mitad de los niños con presentación combinada y una cuarta parte de los inatentos.
+Q|88|Según East-Richard y cols., los déficits transdiagnósticos más frecuentes afectan a:|las funciones ejecutivas y la memoria episódica|la memoria procedimental y el lenguaje|la percepción visual y la motricidad|Aparecen en casi todos los trastornos y grupos de edad.
+Q|96|La hipótesis catecolaminérgica del TDAH propone un déficit de:|dopamina y noradrenalina|serotonina y GABA|acetilcolina e histamina|En corteza prefrontal, cuerpo calloso y ganglios basales.
+Q|97|El patrón electroencefalográfico característico del TDAH es:|aumento de theta y disminución de alfa y beta|aumento de alfa y beta y disminución de theta|aumento de beta y disminución de delta|Una ratio theta/beta elevada se asocia a los síntomas e indica retraso madurativo.
+Q|94|El factor ambiental con más evidencia en el TDAH es:|la prematuridad|la alimentación|el nivel socioeconómico|Su grado se relaciona con la gravedad de los síntomas.
+Q|99|Para Rapport, el déficit nuclear del TDAH está en:|la memoria de trabajo|la inhibición conductual|la motivación|Se basa en el modelo de Baddeley. La inhibición sería secundaria.
+Q|100|El modelo de Brown se diferencia del de Barkley en que propone:|6 funciones ejecutivas sin jerarquía entre ellas|un único déficit central de inhibición|dos vías, una cognitiva y otra motivacional|Activación, concentración, esfuerzo, emoción, memoria y acción.
+Q|101|Un alumno empieza muy activo, se apaga a los diez minutos y se acelera al final. Lo explica el modelo:|cognitivo-energético de Sergeant|de memoria de trabajo de Rapport|de inhibición de Barkley|La dificultad está en regular el esfuerzo y la activación.
+Q|102|En el modelo de doble vía de Sonuga-Barke, la aversión a la demora corresponde a la vía:|motivacional, del circuito mesolímbico|cognitiva, del circuito frontoestriado|temporal, del cerebelo|Después añadió una tercera vía: el procesamiento temporal.
+C|69|Evolución del nombre del TDAH en el DSM|DSM-II: reacción hipercinética infantil.\nDSM-III: déficit de atención con y sin hiperactividad.\nDSM-III-R: trastorno por déficit de atención con hiperactividad.\nDSM-5: déficit de atención/hiperactividad.
+C|73|Hiperactividad e impulsividad|Hiperactividad: conductas excesivas o inapropiadas para la situación.\nImpulsividad: conductas irreflexivas y aceleradas, con posible riesgo.
+C|75|Las 3 presentaciones del TDAH|Combinada, predominante con falta de atención y predominante hiperactiva-impulsiva.
+C|78|Proporción por sexo en el TDAH|2:1 en niños frente a niñas y 1,6:1 en adultos.
+C|76|Matiz de la CIE-11 sobre la inatención|Puede no ser evidente si la tarea ofrece estimulación intensa y recompensas frecuentes.
+C|81|Comorbilidades del TDAH|Trastorno negativista desafiante, trastorno de la conducta, trastorno específico del aprendizaje; también TOC, tics y TEA.
+C|93|Genes relacionados con el TDAH|Es poligenético. Entre otros: FOXP2, DUSP6, SEMA6D y DRD4.
+C|95|Alteraciones estructurales en el TDAH|Retraso madurativo con menor volumen en áreas frontoestriatales, temporoparietales y cerebelosas.
+C|95|Redes neuronales en el TDAH|La red orientada a tareas y la red por defecto se activan a la vez, en lugar de alternarse.
+C|96|Papel de la serotonina en el TDAH|Se asocia a la impulsividad y a la regulación del estado de ánimo.
+C|98|Funciones afectadas por la falta de inhibición (Barkley)|Memoria de trabajo, autorregulación emocional y motivacional, y control del comportamiento dirigido a metas.
+C|103|Teoría de la mente en el TDAH|Cuesta interpretar emociones, intenciones o ironías. Algunos autores la derivan de los déficits ejecutivos.

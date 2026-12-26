@@ -1,0 +1,32 @@
+X|59|El concepto de «nosología» hace referencia a la clasificación de las enfermedades:|Asumiendo el conocimiento etiológico de las mismas|Sin asumir el conocimiento etiológico de las mismas|Físicas, pero no se aplica a los trastornos mentales|Es la clasificación exclusiva de enfermedades.
+X|64|En el diagnóstico de los trastornos mentales, el DSM-5 se caracteriza principalmente por emplear un enfoque:|Politético, en el que se requiere la presencia de un número determinado de criterios para clasificar a un individuo dentro de una categoría diagnóstica, pero sin que esos criterios tengan que ser, necesariamente, los mismos en todas las personas|Dimensional y, en ocasiones, dependiente del método de evaluación utilizado|Psicoanalítico|En el monotético, en cambio, hay que cumplir todos los criterios.
+X|84|La evaluación multiaxial fue introducida en el:|DSM-III|DSM-II|DSM-IV|Constaba de 5 ejes y se suprimió en el DSM-5.
+X|96|El enfoque de clasificación de los trastornos mentales HiTOP:|Es dimensional|Es categorial|Está basado en medidas neurobiológicas|El basado en la neurobiología es el RDoC.
+X|98|El enfoque de clasificación de los trastornos mentales HiTOP es de tipo:|Jerárquico|Categorial|Circular|Son las siglas de Hierarchical Taxonomy of Psychopathology.
+Q|57|Una categoría natural, que existe aunque no sepamos identificarla, es:|un taxón|una nosología|una dimensión|La taxometría permite distinguir lo taxónico de lo dimensional.
+Q|61|El enfoque categorial de clasificación asume que:|se tiene o no se tiene la enfermedad|todo punto de corte es arbitrario|las conductas forman un continuo|Es dicotómico y dominante en psiquiatría.
+Q|62|El trastorno de la Tourette exige cumplir los 4 criterios. Es un ejemplo de método:|monotético|politético|dimensional|Pocas personas los cumplen y se parecen mucho entre sí.
+Q|69|El principal problema de los modelos categoriales en psicopatología es:|la alta comorbilidad entre trastornos|la imposibilidad de comunicar diagnósticos|la ausencia de criterios definitorios|Los límites claros y la exclusividad entre categorías rara vez se cumplen.
+Q|71|El modelo alternativo de los trastornos de personalidad, en la sección III del DSM-5, es un ejemplo de modelo:|híbrido|monotético|circumplejo|Combina categoría diagnóstica y evaluación dimensional.
+Q|73|Los modelos circumplejos son una variante de los:|dimensionales|categoriales|monotéticos|Disponen la dimensión en círculo, con los polos opuestos enfrentados. Muy usados en personalidad.
+Q|80|La primera edición de la CIE que dedicó un capítulo a los trastornos psiquiátricos fue la:|CIE-6|CIE-8|CIE-10|En 1948. El DSM-I es de 1952.
+Q|80|El DSM-I estuvo muy influido por:|Meyer y su concepto de reacción|Kraepelin y su enfoque de síntomas|Feighner y sus criterios de investigación|El DSM-II eliminó el término «reacción».
+Q|82|El DSM-III supuso un cambio de paradigma:|del psicosocial al basado en síntomas|del basado en síntomas al psicosocial|del categorial al dimensional|Se describe como el triunfo de Kraepelin sobre Freud. Es ateórico respecto a las causas.
+Q|86|En el DSM-5 se suprimió:|el sistema multiaxial|el enfoque categorial|la valoración de la gravedad|Pretendía un paso a lo dimensional, pero quedó en una posición intermedia.
+Q|89|Es un diagnóstico nuevo del DSM-5:|el trastorno de atracón|el trastorno de Asperger|la esquizofrenia paranoide|El Asperger quedó englobado en el TEA y se suprimieron los subtipos de esquizofrenia.
+Q|90|Entre las críticas al DSM-5 figura:|la inflación de diagnósticos|la reducción del número de grupos|el exceso de marcadores biológicos|Pasó de 17 a 22 grupos. También se le critica no basarse en la biología.
+Q|91|En la CIE-11, a diferencia del DSM-5, la hipocondría se ubica junto a:|el TOC|los trastornos de ansiedad|los síntomas somáticos|También añade el TEPT complejo.
+Q|91|En la CIE-11 dejan de considerarse trastornos mentales:|los trastornos del sueño y los sexuales|los trastornos alimentarios y el TOC|los trastornos adictivos y los psicóticos|Tampoco la reacción de estrés agudo. El TEPT sí sigue siéndolo.
+Q|99|El RDoC se desarrolló principalmente con fines de:|investigación, con base biológica|uso clínico, con base en síntomas|estadística sanitaria, con base social|Es el enfoque dimensional desde el modelo médico.
+Q|101|El transdiagnóstico busca comprender:|los procesos comunes que generan y mantienen los trastornos|los criterios exclusivos que separan cada trastorno|las bases genéticas propias de cada trastorno|Ejemplos: la TCC-T para trastornos alimentarios y el Protocolo Unificado de Barlow.
+C|57|Clasificación, taxonomía, taxón y nosología|Clasificación: crear grupos homogéneos.\nTaxonomía: sistema o estudio científico de la clasificación.\nTaxón: categoría natural.\nNosología: clasificación de enfermedades con etiología conocida.
+C|62|Método monotético y politético|Monotético: hay que cumplir todos los criterios.\nPolitético: basta con algunos. Predomina en los sistemas actuales.
+C|66|Ventajas de clasificar la conducta anormal|Lenguaje común, recuperar información, construir teoría, impulsar la investigación, predecir, orientar el diagnóstico y tratamiento, y determinar el estatus legal.
+C|69|Los 3 requisitos de un modelo categorial|Límites claros entre categorías, categorías mutuamente excluyentes y homogeneidad entre sus miembros.
+C|74|PRCS|Sistema de la psicología conductual que clasifica conductas, no personas, según sistemas de respuesta. Tuvo escasa aceptación.
+C|85|¿Qué criterio incorporó el DSM-IV?|El de significación clínica: malestar o deterioro significativo.
+C|86|Trastornos del DSM-5 donde se refleja lo dimensional|Discapacidad intelectual, espectro del autismo y espectro de la esquizofrenia, además de la gravedad.
+C|89|Cambios de nombre en el DSM-5|Distimia → trastorno depresivo persistente.\nTrastorno de la identidad sexual → disforia de género.
+C|91|Gaming disorder y gambling disorder|Gaming: adicción a videojuegos, reconocida en la CIE-11.\nGambling: trastorno de juego de apuestas.
+C|93|Problemas de lo categorial que intenta resolver HiTOP|Discontinuidad entre normal y anormal, heterogeneidad, comorbilidad y baja estabilidad de los diagnósticos.
+C|101|Los 4 constructos transdiagnósticos del Protocolo Unificado (Barlow)|Atención autofocalizada, percepción de incontrolabilidad e impredecibilidad, conductas impulsadas por la emoción y evitación emocional.

@@ -1,0 +1,40 @@
+X|133|La epidemiología relativa a la hipersomnia indica que:|No existen diferencias en las prevalencias en función del sexo|Su prevalencia es mayor en mujeres|Su prevalencia es mayor en hombres|Suele empezar en la adolescencia tardía o la adultez temprana.
+X|135|El sonambulismo es una parasomnia que se produce:|Durante el sueño no MOR|Cuando la persona realiza conductas y/o verbalizaciones propias del contenido de los sueños|Por dificultades para conciliar el sueño|Actuar los sueños es propio del trastorno del comportamiento en sueño MOR.
+X|137|La arquitectura o macroestructura en el estudio del sueño hace referencia a:|La organización y distribución de las fases del sueño|La frecuencia y distribución de las señales cerebrales acontecidas durante el sueño|Los trastornos del sueño-vigilia recogidos en el DSM-5|La frecuencia o distribución de las señales es la microestructura.
+X|139|En los trastornos del sueño, la deficiencia en los niveles de hipocretina es un marcador biológico asociado a:|La narcolepsia|La apnea central|El trastorno por desfase horario (jet lag)|La hipersomnia, en cambio, no tiene marcador fisiológico.
+X|141|Habitualmente, el bruxismo:|Se agrava en estados de estrés|Es una conducta que se produce tanto durante el sueño como en estado de vigilia|Produce movimientos involuntarios en las piernas|Puede desaparecer al eliminar las situaciones ansiógenas.
+X|143|El trastorno del sueño más prevalente en la población es:|El insomnio|La hipersomnia|La apnea central|Le sigue la apnea e hipopnea obstructiva.
+X|145|La apnea central del sueño idiopática se caracteriza por presentar:|Paradas respiratorias sin que se produzcan signos de obstrucción respiratoria|Una prevalencia mayor en mujeres que en hombres|Un patrón de respiración característico de las personas obesas|No hay movimientos torácicos ni abdominales durante la parada.
+Q|63|La etapa científica del estudio del sueño comienza con:|la medición electroencefalográfica|las propuestas de Aristóteles|la publicación de la ICSD|Dement y Kleitman clasificaron las fases.
+Q|69|El manual específico de los trastornos del sueño es:|la ICSD-3|la CIE-11|el DSM-5-TR|La CIE-11 les dedica un capítulo separado de los trastornos mentales.
+Q|70|Un término que desaparece en el DSM-5 es:|disomnia|parasomnia|hipersomnia|Pasa a llamarse «trastornos del sueño-vigilia».
+Q|72|El modelo explicativo de Buela-Casal atiende a cuándo, cómo, dónde y:|qué hace la persona para dormir|por qué sueña la persona|cuánto duerme la población|Son factores del ritmo, intrínsecos, extrínsecos y conductas.
+Q|74|El diagnóstico de insomnio exige síntomas al menos:|3 noches por semana durante 3 meses|1 noche por semana durante 3 meses|3 noches por semana durante 1 mes|Entre 1 y 3 meses puede especificarse como episódico.
+Q|76|Dos o más episodios de insomnio en el plazo de un año corresponden al tipo:|recurrente|persistente|agudo|El persistente dura más de 3 meses y el agudo, unos días.
+Q|78|La somnolencia de la hipersomnia, a diferencia de la de la narcolepsia:|no es irresistible|mejora con las siestas|se acompaña de cataplexia|Las siestas no resultan reparadoras.
+Q|78|La prueba con mucha fiabilidad para medir la somnolencia diurna es:|el test de latencias múltiples|el electrooculograma|el índice de apneas por hora|La persona dispone de 20 minutos para dormirse en varios momentos del día.
+Q|82|En la cataplexia, la persona:|pierde el tono muscular y conserva la conciencia|pierde el tono muscular y la conciencia|conserva el tono muscular y pierde la conciencia|La suelen provocar las emociones, sobre todo el humor.
+Q|82|En la polisomnografía de la narcolepsia, la latencia a la fase MOR es inferior a:|15 minutos|60 minutos|90 minutos|Lo normal es empezar por el sueño no MOR.
+Q|90|Una persona tiene 20 apneas por hora. Su apnea obstructiva es:|moderada|leve|grave|Leve: menos de 15. Moderada: de 15 a 30. Grave: más de 30.
+Q|87|Uno de los factores más importantes en la apnea obstructiva es:|el sobrepeso|la edad infantil|el consumo de opiáceos|Los opiáceos se relacionan con un tipo de apnea central.
+Q|94|Alternar respiraciones profundas y superficiales, con paradas, es la respiración de:|Cheyne-Stokes|Klein-Levin|Dement|Es un tipo de apnea central.
+Q|96|La hipoventilación relacionada con el sueño se caracteriza por:|un aumento del CO₂|un aumento del oxígeno|un ritmo respiratorio acelerado|Se asocia a otras enfermedades y a la obesidad.
+Q|100|En la fase de sueño retrasada, si la persona duerme en su horario libre, el sueño es:|normal en cantidad y calidad|escaso y fragmentado|excesivo y no reparador|Es lo que la diferencia del insomnio. El retraso debe superar las 2 horas.
+Q|103|La fase de sueño avanzada es más frecuente en:|personas mayores|adolescentes|niños|La retrasada es típica de la adolescencia.
+Q|107|El tipo de sueño-vigilia no ajustado a las 24 horas afecta a cerca de la mitad de las personas:|invidentes|con obesidad|que trabajan por turnos|No reciben la señal de luz que sincroniza el ritmo.
+Q|115|Los terrores nocturnos se diferencian de las pesadillas en que:|hay amnesia del episodio y es difícil despertar a la persona|se recuerda el contenido y es fácil despertar a la persona|ocurren sobre todo en el último tercio de la noche|Suceden en sueño no MOR, en el primer tercio de la noche.
+Q|120|Una persona que tiene pesadillas a diario presenta gravedad:|grave|moderada|leve|Leve: menos de una por semana. Moderada: varias por semana.
+Q|122|La característica fundamental del trastorno del comportamiento en sueño MOR es:|la ausencia de atonía muscular|el exceso de atonía muscular|la amnesia total del episodio|Se asocia a trastornos degenerativos como el Parkinson.
+Q|127|En el síndrome de piernas inquietas, las molestias:|se alivian con el movimiento|empeoran con el movimiento|aparecen sobre todo por la mañana|Empeoran con la inactividad y por la noche. Es más frecuente en mujeres.
+C|61|Sueño (definición)|Estado funcional, reversible y cíclico, con inmovilidad relativa y mayor umbral de respuesta a estímulos.
+C|66|Macroestructura y microestructura del sueño|Macroestructura: distribución de las fases.\nMicroestructura: frecuencia y distribución de las señales propias del sueño.
+C|78|Borrachera del sueño|Dificultad para estar alerta y despejado tras despertar, típica de la hipersomnia.
+C|80|Hipersomnia aguda y subaguda|Aguda: menos de 1 mes.\nSubaguda: entre 1 y 3 meses.
+C|86|Apnea e hipopnea|Apnea: interrupción completa del flujo de aire.\nHipopnea: interrupción parcial.
+C|89|Los 2 patrones de inicio de la apnea obstructiva|Entre los 3 y los 8 años (suele desaparecer) y en la adultez media, con aumento de peso y ronquido.
+C|94|Los 3 tipos de apnea central (DSM-5)|Idiopática, respiración de Cheyne-Stokes y con consumo concurrente de opiáceos.
+C|100|Los tipos de trastorno del ritmo circadiano|Fase retrasada, fase avanzada, irregular, no ajustado a las 24 horas, por turnos laborales y jet lag.
+C|113|Trastornos del despertar del sueño no MOR|Despertar incompleto en el primer tercio de la noche, con amnesia. Incluye sonambulismo, terrores nocturnos y arousals confusionales.
+C|116|Arousal confusional y borrachera del sueño|Arousal confusional: actúa sin haber despertado del todo.\nBorrachera del sueño: ya está despierta.
+C|118|Pesadillas: momento, recuerdo y despertar|Segunda mitad de la noche (MOR), se recuerdan con facilidad y la orientación al despertar es rápida.
+C|125|Parálisis del sueño aislada recurrente|Despertar parcial sin control muscular, a menudo con alucinaciones hipnopómpicas. Dura un par de minutos.

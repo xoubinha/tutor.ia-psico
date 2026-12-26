@@ -1,0 +1,36 @@
+Q|7|La ortorexia y la diabulimia se consideran:|alimentación alterada (disordered eating)|trastornos alimentarios del DSM-5|trastornos de la ingestión infantil|La alimentación alterada puede tener también un elevado impacto en la salud.
+Q|8|La obesidad, según la CIE-11, es:|una condición médica general|un trastorno mental|un trastorno alimentario|Se estudia aquí por el papel de los factores emocionales.
+Q|11|Un niño ingiere de forma persistente papel y tiza. Se trata de:|pica|rumiación|evitación de la ingestión|Son sustancias no nutritivas, sin aversión general a la comida.
+Q|11|La regurgitación repetida del alimento, sin náusea ni asco, define:|la rumiación|la pica|la bulimia|La comida vuelve a la boca tras haberla ingerido.
+Q|14|Sobre el peso en la anorexia nerviosa, el DSM-5:|exige un peso significativamente bajo, sin punto de corte|exige un punto de corte fijo de IMC|no tiene en cuenta el peso|El IMC se usa solo para especificar la gravedad.
+Q|15|En la bulimia nerviosa, los atracones y las conductas compensatorias deben darse de media:|una vez por semana durante 3 meses|dos veces por semana durante 6 meses|una vez por semana durante 1 mes|Es la misma frecuencia que en el trastorno de atracones.
+Q|15|La gravedad de la bulimia nerviosa se especifica según:|la frecuencia de conductas compensatorias|el IMC de la persona|la cantidad ingerida en cada atracón|En el trastorno de atracones depende del número de atracones.
+Q|16|El trastorno de atracones se diferencia de la bulimia por:|la ausencia de conductas compensatorias recurrentes|la ausencia de sensación de pérdida de control|la ausencia de malestar tras el atracón|Es un diagnóstico nuevo del DSM-5.
+Q|18|Los criterios GOS se propusieron para diagnosticar trastornos alimentarios en:|la infancia|la vejez|los deportistas|Great Ormond Street.
+Q|19|La transición diagnóstica más habitual entre los trastornos alimentarios es de:|anorexia a bulimia|bulimia a anorexia|atracones a anorexia|Ocurre en torno a la mitad de los casos de anorexia.
+Q|21|La primera formulación transdiagnóstica de los trastornos alimentarios fue la de:|Fairburn|Russell|Gull|Dio lugar a una extensión de la TCC.
+Q|23|El núcleo de la anorexia nerviosa es:|la sobrevaloración de la imagen corporal|la pérdida de peso|la amenorrea|La pérdida de peso es lo más llamativo, pero no el elemento principal.
+Q|25|Las ideas sobre el peso en la anorexia se consideran sobrevaloradas y no obsesiones porque son:|egosintónicas|egodistónicas|delirantes|Son coherentes con la manera en que la persona se define.
+Q|26|El subtipo de anorexia con más impulsividad y peor pronóstico es el:|con atracones/purgas|restrictivo|atípico|El restrictivo se asocia a mayor perfeccionismo y rigidez.
+Q|27|Una secuela de la anorexia que puede persistir tras recuperar el peso es:|la osteoporosis|la bradicardia|el lanugo|También el prolapso de la válvula mitral y la cifosis.
+Q|30|El trastorno más comórbido con la anorexia nerviosa, junto a la ansiedad, es:|la depresión|la esquizofrenia|el TDAH|A veces se observan también rasgos de TEA.
+Q|31|En las personas recuperadas de anorexia, los niveles de 5-HIAA respecto a los grupos control son:|más elevados|más bajos|iguales|Durante el trastorno son bajos.
+Q|35|El término «bulimia nerviosa» fue acuñado por:|Gerald Russell|Charles Lasègue|William Gull|Lasègue y Gull describieron la anorexia a finales del siglo XIX.
+Q|38|La edad de inicio de la bulimia, respecto a la de la anorexia, es:|más tardía|más temprana|la misma|Se sitúa entre los 18 y los 21 años; la anorexia, entre los 13 y los 18.
+Q|41|El rasgo de personalidad más destacado en la bulimia es:|la búsqueda de novedades|la persistencia|la baja evitación del daño|La persistencia destaca en la anorexia restrictiva.
+Q|45|El trastorno alimentario más prevalente es:|el trastorno de atracones|la bulimia nerviosa|la anorexia nerviosa|También es el de inicio más tardío y el de mayor porcentaje de hombres.
+Q|44|En el trastorno de atracones, la sobrevaloración de la imagen corporal:|no es criterio, pero suele estar presente|es un criterio diagnóstico|no aparece en estas personas|Se relaciona con la gravedad y no con el IMC.
+Q|47|Si una persona cumple criterios de obesidad y de trastorno de atracones:|se registran ambos diagnósticos|solo se registra la obesidad|solo se registra el trastorno|Estas personas tienen peor ajuste psicológico que quienes solo tienen obesidad.
+Q|56|La carga genética estimada en la obesidad ronda el:|30 %|70 %|5 %|El entorno actual, llamado obesogénico, tiene un gran peso.
+C|7|Feeding y eating|Feeding: ser alimentado por otro (trastornos de la ingestión, en la infancia).\nEating: comer por uno mismo (trastornos alimentarios).
+C|11|Trastorno de evitación/restricción de la ingestión|Se evita o restringe la comida por sus características sensoriales o tras una experiencia aversiva, sin preocupación por el peso.
+C|21|Los 4 componentes transdiagnósticos de Fairburn|Baja autoestima, perfeccionismo rígido, intolerancia a las emociones y dificultades interpersonales.
+C|29|Factores de mal pronóstico en la anorexia nerviosa|Larga duración con intentos terapéuticos fallidos, peso mínimo alcanzado, inicio tardío, personalidad premórbida y dificultades sociales.
+C|32|Sustrato de personalidad en la anorexia nerviosa|Obsesivo-compulsivo: perfeccionismo, excesiva responsabilidad, intolerancia a la incertidumbre y necesidad de control.
+C|36|Significado de la delgadez en anorexia y en bulimia|Anorexia: éxito en sí mismo, control sobre el cuerpo.\nBulimia: intento de ser querida y valorada.
+C|36|Signo de Russell|Callosidades en la mano asociadas a la bulimia nerviosa.
+C|42|Espiral de la restricción dietética|La insatisfacción lleva a restringir, la restricción favorece el atracón, y el malestar lleva a restringir de nuevo.
+C|38|Predictores de mal pronóstico en la bulimia|Obesidad infantil, peor ajuste psicosocial, abuso de alcohol, mayor duración e importancia mantenida de la delgadez.
+C|50|Entorno tóxico u obesogénico|Exposición constante a comida calórica y barata, junto con sedentarismo.
+C|52|Déficits cognitivos descritos en la obesidad|Dificultades en la toma de decisiones, la flexibilidad mental y el cambio de enfoque.
+C|58|Transición nutricional|En los lugares con malnutrición por déficit aparece también malnutrición por exceso, por los alimentos industrializados.

@@ -1,0 +1,46 @@
+X|63|El deterioro cognitivo global suele ser superior en:|El espectro de la esquizofrenia|Los trastornos depresivos|La fase maníaca del trastorno bipolar|Orden: esquizofrenia, trastorno bipolar y depresión con síntomas psicóticos.
+X|65|La dimensión desorganizada o cognitiva de la esquizofrenia forma parte de los síntomas:|Positivos|Negativos|Psicóticos|Los síntomas positivos pueden ser psicóticos o desorganizados.
+X|67|La clasificación que Crow realizó sobre la esquizofrenia:|Supone distinguir entre el tipo I y II, siendo el tipo I el que tiene más carga de sintomatología positiva|Ha sido recogida por el DSM-5|Supone distinguir entre los tipos A, B y C, siendo el tipo A el más pernicioso|En el tipo II predominan los síntomas negativos.
+X|69|El trastorno delirante se caracteriza, principalmente, por:|Presentar como delirio más común el delirio persecutorio|Presentar un inicio precoz, normalmente en la etapa adolescente|Producir un grave deterioro psicosocial|Aparece hasta en el 70 % de los casos. El inicio es tardío, entre los 35 y los 45 años.
+X|71|Para el trastorno esquizoafectivo el DSM-5 propone como criterio diagnóstico:|Que los síntomas psicóticos deben observarse durante un período de al menos 2 semanas sin síntomas afectivos|La ausencia de simultaneidad de los síntomas afectivos y psicóticos, es decir, ambos síntomas deben alternarse cronológicamente|Que los síntomas psicóticos deben observarse durante un período de al menos 2 meses sin síntomas afectivos|Así se descarta un trastorno del ánimo con síntomas psicóticos.
+X|73|Es común que, en la fase prodrómica de la esquizofrenia, la primera sintomatología en aparecer sea de carácter:|Negativo|Positivo|Psicótico|También hay síntomas afectivos y otros muy inespecíficos.
+X|75|La «esquizotaxia» se puede considerar como:|Una predisposición genética a la esquizofrenia|Una sintomatología que afecta a los movimientos anómalos característicos de la esquizofrenia|Un marcador biológico de la esquizofrenia|Es el punto de partida del modelo de Meehl.
+X|77|El patrón persistente de comportamiento caracterizado por las excentricidades y las creencias inusuales es propio del trastorno:|Esquizotípico|Esquizofreniforme|Esquizoafectivo|Se clasifica en los trastornos de personalidad, pero pertenece al espectro.
+X|79|En la fase residual de la esquizofrenia predominan los síntomas:|Negativos|Positivos|Desorganizados o cognitivos|Se recupera la crítica y puede aparecer depresión, con riesgo de suicidio.
+X|81|En la esquizofrenia, la «alogia» forma parte de los síntomas:|Negativos|Positivos|Psicóticos|Pertenece, con el afecto aplanado, al componente de expresión disminuida.
+X|83|La característica central del trastorno delirante es la presencia de:|Delirios sistematizados|Delirios no sistematizados|Alucinaciones no relacionadas con los delirios|Si hay alucinaciones, se relacionan con el tema del delirio.
+X|85|Los estudios epidemiológicos acerca de la esquizofrenia indican que, en general:|En los hombres se observan síntomas más graves de la dimensión negativa|En las mujeres se aprecian menos alucinaciones que en los hombres|El trastorno se manifiesta en mayor medida en zonas rurales en comparación con las zonas urbanas|En las mujeres hay más alucinaciones y la incidencia es superior en zonas urbanas.
+Q|8|El primero en identificar el cuadro, como demencia precoz, fue:|Kraepelin|Bleuler|Schneider|Bleuler acuñó después el término «esquizofrenia».
+Q|9|Para Bleuler, los delirios y las alucinaciones eran síntomas:|accesorios|básicos|de primer rango|Básicos: asociación, afecto aplanado, ambivalencia y autismo.
+Q|9|Los síntomas de primer orden, considerados patognomónicos, son de:|Schneider|Crow|Strauss y Carpenter|El DSM actual les ha ido restando peso.
+Q|28|En el DSM-5, los subtipos clásicos de esquizofrenia:|desaparecieron por falta de validez|se mantuvieron sin cambios|se redujeron a paranoide y catatónico|Paranoide, desorganizada, catatónica, indiferenciada y residual eran del DSM-IV.
+Q|29|Para diagnosticar esquizofrenia, los signos de la alteración deben persistir al menos:|6 meses|1 mes|1 año|Con al menos 1 mes de síntomas del criterio A.
+Q|29|El criterio A de la esquizofrenia exige dos síntomas y que al menos uno sea:|delirios, alucinaciones o lenguaje desorganizado|catatonía, abulia o afecto aplanado|alucinaciones, catatonía o abulia|La conducta catatónica y los síntomas negativos no bastan por sí solos.
+Q|48|Un cuadro psicótico de 3 semanas con recuperación completa encaja con:|trastorno psicótico breve|trastorno esquizofreniforme|esquizofrenia|Breve: de 1 día a menos de 1 mes. Esquizofreniforme: de 1 a 6 meses.
+Q|36|El trastorno esquizofreniforme fue propuesto por:|Langfeldt|Kasanin|Kahlbaum|No está en la CIE. Kasanin propuso el esquizoafectivo.
+Q|38|La evolución más habitual del trastorno esquizofreniforme es hacia:|la esquizofrenia o el esquizoafectivo|la remisión completa y estable|el trastorno delirante|Ocurre hasta en dos tercios de los casos.
+Q|22|Dentro de la dimensión negativa, pertenecen al componente experiencial:|anhedonia, aislamiento y avolición|afecto aplanado y alogia|catatonía y ambivalencia|El afecto aplanado y la alogia son expresión emocional disminuida.
+Q|23|Los síntomas negativos debidos a la medicación se consideran:|secundarios|primarios|residuales|El síndrome deficitario exige síntomas primarios y estables durante al menos 1 año.
+Q|25|La relación entre depresión y síntomas negativos es que:|la depresión empeora los negativos, pero no al revés|los negativos empeoran la depresión, pero no al revés|no guardan ninguna relación entre sí|A más gravedad de los negativos, menos probable es apreciar depresión.
+Q|19|En la esquizofrenia, la neurocognición más afectada es:|la velocidad de procesamiento y la memoria verbal|las funciones ejecutivas y la visión|la memoria procedimental y el cálculo|En el trastorno bipolar predominan los problemas ejecutivos.
+Q|30|La esquizofrenia comienza en las mujeres, respecto a los hombres:|unos 3 o 4 años más tarde|unos 3 o 4 años antes|a la misma edad|El inicio temprano en hombres se asocia a mayor deterioro cognitivo.
+Q|33|La parafrenia, de aparición tardía, se sitúa entre la esquizofrenia y:|el trastorno delirante|el trastorno bipolar|la demencia|Predomina en mujeres, con delirios más sistematizados y menos deterioro.
+Q|34|La crítica excesiva, la hostilidad y la sobreprotección familiar que favorecen recaídas se conocen como:|emoción expresada|doble vínculo|síndrome deficitario|Se asocia a recaídas en más del 55 % de los casos.
+Q|45|El trastorno esquizotípico evoluciona hacia la esquizofrenia:|raramente|en la mayoría de los casos|en la mitad de los casos|Su pronóstico no es desfavorable.
+Q|49|El trastorno psicótico breve se convierte, en la mitad de los casos, en:|trastornos afectivos|esquizofrenia|trastorno delirante|En general tiene buen pronóstico.
+Q|52|El delirio de que otra persona, de estatus superior, está enamorada del paciente es de tipo:|erotomaníaco|celotípico|de grandiosidad|También llamado de Clérambault.
+Q|58|Que la psicosis sea la vía final común de múltiples etiologías se denomina:|equifinalidad|multifinalidad|comorbilidad|No se ha encontrado una causa necesaria y suficiente.
+Q|60|Para el modelo de red, un trastorno mental es:|el conjunto de síntomas que interactúan entre sí|la expresión de una causa latente común|la alteración de un único neurotransmisor|Procede de la teoría de los sistemas complejos.
+C|6|Fenotipo ampliado de la psicosis|Rasgos o síntomas psicóticos subclínicos en la población general, sin intensidad, frecuencia ni deterioro suficientes.
+C|9|Los 4 síntomas básicos de Bleuler|Asociación (falta de), afecto aplanado, ambivalencia y autismo.
+C|13|Las 4 dimensiones del espectro de la esquizofrenia|Psicótica, desorganizada o cognitiva, negativa y afectiva.
+C|14|Alteraciones del self|Experiencias de influencia, pasividad y control, con pérdida de los límites personales y de la agencia, e hiperreflexividad.
+C|24|Modelo de Meehl|La esquizotaxia (predisposición genética), junto con el ambiente, da lugar a la esquizotipia y puede llegar a la esquizofrenia. Destaca el papel de la anhedonia.
+C|31|Las 3 fases de la esquizofrenia|Prodrómica, activa y residual.
+C|31|EMAR|Estados mentales de alto riesgo. Los tardíos incluyen síntomas psicóticos atenuados y síntomas breves o intermitentes.
+C|34|Factores del pronóstico en la esquizofrenia|Dominancia y duración de los síntomas negativos, tiempo hasta el tratamiento y emoción expresada en la familia.
+C|37|Duración: breve, esquizofreniforme y esquizofrenia|Breve: de 1 día a menos de 1 mes.\nEsquizofreniforme: de 1 a 6 meses.\nEsquizofrenia: 6 meses o más.
+C|36|Factores de buen pronóstico en el trastorno esquizofreniforme|Inicio rápido, confusión, escasa sintomatología negativa y buen ajuste premórbido.
+C|52|Tipos de delirio en el trastorno delirante|Erotomaníaco, de grandiosidad, celotípico, persecutorio, somático, mixto y no especificado.
+C|55|Transición de los EMAR a psicosis|Entre el 22 y el 36 % en 3 años, la mayoría a esquizofrenia. La mayor parte no transita.
+C|61|Perspectiva fenomenológica-contextual|Los síntomas se entienden desde la biografía y el contexto de la persona, no solo como un problema biológico.

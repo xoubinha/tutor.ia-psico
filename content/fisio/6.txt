@@ -1,0 +1,61 @@
+Q|1|La capacidad de introducir una frase dentro de otra de forma indefinida se llama:|recursividad|prosodia|analogía|Es propia de la sintaxis humana, junto con la flexibilidad.
+Q|1|Son exclusivas del lenguaje humano las palabras:|de función|de contenido|de alerta|Palabras como «y», «en» o «de», sin significado propio fuera del lenguaje.
+Q|2|La entonación vocal que puede cambiar el sentido literal de una oración es:|la prosodia|la morfología|la semántica|Se incluye en la dimensión fonológica.
+Q|2|La dimensión del lenguaje que regula su uso apropiado según el contexto es la:|pragmática|gramatical|semántica|La gramatical incluye sintaxis y morfología.
+Q|2|Según la teoría de la Facultad del Lenguaje, el componente que más contribuyó a la evolución del lenguaje es el:|sintáctico|semántico|fonológico|La visión del código del lenguaje da prioridad al semántico.
+Q|3|El aparato fonador sofisticado y la capacidad simbólica aparecen ya juntos en:|Homo heidelbergensis|Homo habilis|Homo erectus|Lo indican el hioides modificado, el descenso de la laringe y los enterramientos.
+Q|3|El descenso de la laringe permitió el habla a costa de:|un mayor riesgo de atragantamiento|una menor capacidad pulmonar|una pérdida de sensibilidad olfativa|Por eso el lenguaje tuvo que ofrecer una gran ventaja evolutiva.
+Q|4|El gen identificado en la familia KE es:|FOXP2|CNTNAP2|CMIP|Está en el brazo largo del cromosoma 7 y codifica un factor de transcripción.
+Q|4|Las personas con mutación en CNTNAP2 fallan especialmente al:|repetir pseudopalabras|nombrar objetos familiares|leer palabras irregulares|Requiere memoria a corto plazo fonológica. FOXP2 regula este gen.
+Q|5|Los genes ATP2C2 y CMIP se sitúan en el cromosoma:|16|7|X|Parecen más implicados en tareas de memoria que en el lenguaje en sí.
+Q|7|El planum temporale suele ser mayor en:|el hemisferio izquierdo|el hemisferio derecho|ninguno: es simétrico|En dos tercios de la población. Se aprecia ya en el feto a las 31 semanas.
+Q|7|La torsión de Yakovlev se refiere a que:|sobresalen el polo frontal derecho y el occipital izquierdo|sobresalen el polo frontal izquierdo y el occipital derecho|sobresalen los dos polos del hemisferio izquierdo|Se relaciona con la dominancia de la mano derecha y aparece hacia los 3 años.
+Q|8|Los pacientes con afasia por lesión izquierda se recuperan mejor si tienen más volumen en el hemisferio derecho de:|el segmento largo del fascículo arqueado|el cuerpo calloso posterior|el fascículo uncinado|Es el segmento de conexión directa temporofrontal.
+Q|8|A un paciente comisurotomizado se le proyecta un círculo en el campo visual izquierdo. Lo esperable es que:|no pueda nombrarlo, pero sí seleccionarlo con la mano|pueda nombrarlo, pero no seleccionarlo con la mano|no pueda nombrarlo ni seleccionarlo con la mano|La información llega al hemisferio derecho. Ojo: el texto de la diapositiva repite «campo visual derecho», pero el dibujo muestra que es el izquierdo.
+Q|8|El término «dominancia cerebral» fue introducido por:|John Hughlings Jackson|Michael Gazzaniga|Paul Broca|Consideraba el HI dominante y el HD «mudo» o menor.
+Q|9|Una persona con daño en el hemisferio derecho tenderá a:|interpretar literalmente el lenguaje figurado|hablar de forma agramatical y poco fluida|dejar de escribir, aunque siga hablando|El HD aporta pragmática, prosodia y lenguaje automático.
+Q|9|Si la lesión del hemisferio izquierdo ocurre a edades muy tempranas:|el HD asume las funciones del lenguaje|el lenguaje no llega a desarrollarse|solo se desarrolla la comprensión|La lateralización es producto de la maduración.
+Q|10|Un paciente habla despacio, sin artículos ni verbos conjugados, pero lo que dice tiene sentido. Presenta afasia de:|Broca|Wernicke|conducción|Agramatismo y apraxia del habla la definen. También hay problemas con sintaxis compleja.
+Q|10|En la afasia de Wernicke el habla es:|fluida y gramatical, pero sin sentido|lenta y agramatical, pero con sentido|fluida y con sentido, pero sin repetición|La comprensión está muy deteriorada y el paciente no se extraña de su habla.
+Q|11|El síntoma que mejor define la afasia de conducción es la dificultad para:|repetir palabras oídas|comprender palabras oídas|articular sonidos aislados|Se debe al daño del fascículo arqueado. El paciente es consciente de sus errores.
+Q|11|Un paciente repite frases a la perfección, pero no sabe lo que significan. Es una afasia:|transcortical sensorial|transcortical motora|de conducción|La repetición se conserva porque Broca y Wernicke siguen conectadas.
+Q|11|En el modelo de Wernicke-Geschwind, la forma visual de la palabra se convierte en código lingüístico en:|el giro angular|el área de Broca|el fascículo arqueado|Interviene en la lectura en voz alta, antes de llegar a Wernicke.
+Q|12|Señale la opción que NO es una limitación del modelo de Wernicke-Geschwind:|Propone un procesamiento en paralelo de varios niveles|No incluye el tálamo ni los ganglios basales|No hay una relación clara entre tipo de afasia y lugar de la lesión|Lo que se le critica es lo contrario: plantea un procesamiento secuencial, con niveles independientes.
+Q|13|La parte del área de Broca más asociada al circuito dorsal (fonología y sintaxis) es:|AB44|AB45|AB22|AB45 se asocia más al circuito ventral y a la semántica.
+Q|13|En el modelo de doble ruta del lenguaje oral, la corriente dorsal:|une los sonidos con el sistema motor|une los sonidos con su significado|reconoce visualmente las palabras|Está muy lateralizada en el HI.
+Q|14|Respecto a la dorsal, la ruta ventral del lenguaje oral:|está presente ya al nacer y poco lateralizada|madura hacia los 7 años y está muy lateralizada|está presente al nacer y muy lateralizada|Sirve para la comprensión. La dorsal es la que madura más tarde.
+Q|14|El fascículo que interviene en denominación, asociación semántica y recuperación léxica es:|el uncinado|el longitudinal inferior|el frontooccipital inferior|Conecta el lóbulo temporal anterior con la región orbitofrontal.
+Q|16|El español es un idioma transparente porque:|a cada grafema suele corresponderle un fonema|cada signo representa un concepto|un mismo grafema tiene varios fonemas|El inglés es opaco y el chino, ideográfico.
+Q|17|Para leer en voz alta la pseudopalabra «LUPRE» se necesita la vía:|subléxica|léxica semántica|léxica no semántica|Aplica las reglas de conversión de grafema a fonema.
+Q|17|En el modelo de doble ruta de la lectura, la vía subléxica se corresponde con la ruta:|dorsal|ventral|ortográfica|La léxica se corresponde con la ventral.
+Q|18|El patrón semántico del modelo del triángulo equivale, en el modelo de doble ruta, a la vía:|léxica|subléxica|fonológica|El patrón fonológico equivale a la subléxica.
+Q|19|Dejerine describió un paciente con alexia sin agrafia, que tenía dañada:|la conexión entre la corteza visual y el giro angular izquierdo|la conexión entre el área de Wernicke y el área de Broca|la corteza motora primaria del hemisferio izquierdo|No podía leer, pero sí escribir, hablar y comprender.
+Q|20|La activación del área de forma visual de las palabras aumenta con:|la experiencia lectora|la edad|la escucha de palabras|Se localiza en la región occipitotemporal izquierda; se identifica con el giro fusiforme (AB37).
+Q|21|Un paciente lee bien palabras familiares, incluso irregulares, pero no pseudopalabras. Presenta dislexia:|fonológica|superficial|letra a letra|Tiene dañada la ruta fonológica y utiliza la visual-léxica.
+Q|21|La dislexia superficial cursa con dificultad para leer:|palabras irregulares|pseudopalabras|palabras regulares|Está dañada la ruta léxica. Es rara en español.
+Q|21|Leer «cuna» donde pone «bebé» es una paralexia semántica, típica de la dislexia:|profunda|superficial|fonológica|Es la más grave: están dañadas las dos rutas.
+Q|22|En los cerebros de personas con dislexia del desarrollo se ha observado:|pérdida de asimetría del planum temporale|aumento de asimetría del planum temporale|ausencia del cuerpo calloso|También ectopias y menos sustancia blanca en el fascículo arqueado izquierdo.
+Q|23|En la dislexia del desarrollo se observa sobreactivación en:|el giro frontal inferior izquierdo|la región occipitotemporal izquierda|la región dorsal posterior izquierda|Se atribuye al esfuerzo articulatorio. Las otras dos están menos activadas.
+C|1|Diferencia entre lenguaje, lengua y habla|Lenguaje: sistema para expresar ideas.\nLengua: signos y reglas de un grupo.\nHabla: forma audible y uso particular del lenguaje.
+C|2|Las 5 dimensiones del lenguaje|Fonológica, semántica, gramatical (sintaxis y morfología), pragmática y lexicón.
+C|3|Las 2 condiciones para que se desarrolle el lenguaje|Un aparato fonador sofisticado y capacidad simbólica.
+C|4|Las 2 teorías sobre el origen del lenguaje|A partir de los gestos, o paso a paso desde un protolenguaje basado en movimientos de la mandíbula y chasquidos de labios.
+C|5|Características comunes de los genes del lenguaje|Se expresan pronto en la embriogénesis, en las mismas zonas del cerebro, y participan en el desarrollo del SN.
+C|5|Las 3 comisuras principales del cerebro|Anterior, posterior y cuerpo calloso (la mayor, con más de 200 millones de fibras).
+C|8|Los 3 segmentos del fascículo arqueado|Directo: temporofrontal.\nAnterior: Broca con parietal inferior (Geschwind).\nPosterior: Wernicke con parietal inferior.
+C|9|Funciones del hemisferio derecho en el lenguaje|Pragmática, prosodia y otros aspectos paralingüísticos, y lenguaje automático (series, saludos).
+C|10|Áreas de Brodmann de Broca y Wernicke|Broca: AB44 y 45.\nWernicke: AB22.
+C|11|Afasia transcortical motora|Se interrumpe la conexión entre el centro del pensamiento y Broca. Cuesta hablar de forma espontánea, pero la repetición se conserva.
+C|12|Recorrido de la lectura en voz alta (Wernicke-Geschwind)|V1 y áreas visuales → giro angular → Wernicke → fascículo arqueado → Broca → corteza motora.
+C|12|Afasia por lesión de los ganglios basales y del tálamo|Ganglios basales: parecida a la de Broca.\nTálamo: parecida a la transcortical motora, con repetición intacta.
+C|14|Las 3 vías de la ruta ventral|Fascículo uncinado, fascículo longitudinal inferior y fascículo frontooccipital inferior.
+C|14|Las 2 funciones de la ruta dorsal|Repetir (paso de sonido a articulación) y procesar sintaxis compleja.
+C|16|Los 3 sistemas del lenguaje escrito|Ortográfico, fonológico y semántico.
+C|16|Lectura fonética y lectura global|Fonética: grafema a fonema; lenta, sirve para cualquier palabra en idiomas transparentes.\nGlobal: forma completa; rápida, requiere dominio de la lengua.
+C|17|Modelo del triángulo|Modelo conexionista para el aprendizaje de la lectura: asocia ortografía, fonología y semántica de forma bidireccional.
+C|18|Aportación de Exner|Localizó en la parte posterior del giro frontal izquierdo un área implicada en la escritura.
+C|19|Sistema dorsal y ventral en la lectura|Dorsal: integra lo visual con la fonología; destaca con pseudopalabras.\nVentral: ruta visual rápida que reconoce la palabra completa.
+C|20|Dislexia adquirida y del desarrollo|Adquirida: por daño cerebral en quien ya leía (alexia).\nDel desarrollo: aparece al aprender a leer.
+C|21|Alexia pura o dislexia letra a letra|Lectura muy lenta, más cuanto más larga es la palabra, sin afasia ni dificultad para escribir. Puede haber daño en el giro fusiforme izquierdo.
+C|22|Predictores de la dislexia del desarrollo|Conciencia fonológica, denominación rápida de imágenes y memoria verbal a corto plazo.
+C|22|Ectopias|Neuronas que no llegaron a su capa cortical durante la migración y causan malformaciones. Se han visto en dislexia.

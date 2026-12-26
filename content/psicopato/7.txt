@@ -1,0 +1,39 @@
+X|107|La droga «ilegal» más consumida en el mundo es:|El cannabis|El alcohol|La cocaína|En España es también la ilegal que se empieza a consumir a edad más temprana.
+X|109|Según el DSM-5 ¿cuál es uno de los criterios para considerar la remisión inicial en un trastorno por consumo de sustancias?|El individuo ha permanecido sin consumir la sustancia durante al menos 3 meses y menos de 12 meses|El individuo ha permanecido sin consumir la sustancia más de un mes y menos de 2 meses|El deseo intenso de consumo («craving») ha desaparecido|A partir de 12 meses es remisión continuada. El craving puede persistir.
+X|113|En la tolerancia adquirida a una sustancia, la «farmacodinámica» estudia:|Lo que una droga o fármaco hace al organismo|Lo que el organismo le hace a la droga o al fármaco|La sensibilidad a la sustancia desde la primera administración|Lo que el organismo hace a la droga es la farmacocinética.
+X|115|La «oxicodona» es un fármaco:|De tipo opioide|De tipo alucinógeno|Que produce efectos semejantes a la cocaína|Como el fentanilo, se usa para el dolor y crea mucha dependencia.
+X|119|En las drogodependencias el concepto de «tolerancia invertida» hace referencia a la:|Propiedad de producir los mismos efectos con dosis más bajas|Existencia de un consumo intenso de forma precoz al comienzo de un acontecimiento|Tolerancia a los efectos de otra droga que tiene una acción semejante|Lo último es la tolerancia cruzada.
+X|121|Una sustancia que fue inicialmente usada como descongestivo nasal es la:|Anfetamina|Heroína|Morfina|Por su efecto vasoconstrictor.
+Q|14|Respecto al DSM-IV, el DSM-5 eliminó la distinción entre:|abuso y dependencia|intoxicación y abstinencia|consumo y sustancia inducida|La sustituye por niveles de gravedad.
+Q|26|El trastorno por consumo de sustancias exige, en un período de 12 meses, al menos:|2 de 11 síntomas|3 de 11 síntomas|4 de 9 síntomas|Leve: 2 o 3. Moderado: 4 o 5. Grave: 6 o más.
+Q|24|Una persona cumple 5 síntomas del trastorno por consumo de sustancias. La gravedad es:|moderada|leve|grave|Moderada son 4 o 5 síntomas.
+Q|16|La neuroadaptación explica:|el síndrome de abstinencia|la intoxicación aguda|la escalada en el consumo|El cerebro compensa la acción repetida de la sustancia; al retirarla aparece la abstinencia.
+Q|17|Que el hígado aprenda a eliminar antes una sustancia es tolerancia:|farmacocinética|farmacodinámica|conductual|También se llama metabólica. La conductual depende del aprendizaje y del contexto.
+Q|18|Una persona con tolerancia al alcohol la tiene también a los barbitúricos. Es tolerancia:|cruzada|invertida|aguda|Relacionada con ella está la dependencia cruzada, como la metadona con la heroína.
+Q|19|El craving es:|el deseo intenso de consumir|el malestar al dejar de consumir|el aumento progresivo de la dosis|El DSM-5 lo incorporó como criterio y es causa frecuente de recaída.
+Q|30|Antes de diagnosticar un trastorno mental en alguien que consume, el DSM-5 aconseja esperar:|unas 4 semanas de abstinencia|unas 24 horas de abstinencia|al menos 12 meses de abstinencia|Si los síntomas no remiten, se trata de un trastorno mental independiente.
+Q|32|La patología dual es la coexistencia de un trastorno por consumo con:|otro trastorno mental|otra adicción a sustancias|una enfermedad médica|La dependencia de varias sustancias es politoxicomanía.
+Q|36|El delirium tremens es una complicación grave de la abstinencia de:|alcohol|cocaína|cannabis|Suele aparecer a los 2 o 3 días y tiene una mortalidad del 10 al 20 % sin tratamiento.
+Q|38|El DSM-5 no reconoce la intoxicación por:|tabaco|cafeína|inhalantes|Sí recoge su abstinencia.
+Q|41|Para la cafeína, el DSM-5 no reconoce:|el trastorno por consumo|la intoxicación|la abstinencia|El síntoma característico de la abstinencia es la cefalea.
+Q|42|El componente del cannabis responsable de su poder adictivo es:|el THC|el cannabidiol|la anandamida|Delta-9-tetrahidrocannabinol.
+Q|43|El estado de pasividad e indiferencia por consumo prolongado de THC se llama síndrome:|amotivacional|de abstinencia|serotoninérgico|Persiste tras interrumpir el consumo.
+Q|47|La dependencia de la cocaína es sobre todo:|psicológica|física|cruzada|La disforia y la anhedonia pueden durar de 1 a 10 semanas.
+Q|48|Las anfetaminas se distinguen de la cocaína en que:|aumentan la liberación de dopamina y noradrenalina|bloquean la recaptación de dopamina y noradrenalina|activan los receptores opioides|La cocaína bloquea la recaptación.
+Q|50|La miosis (pupilas contraídas) es típica de la intoxicación por:|opiáceos|cocaína|alucinógenos|En la abstinencia aparece lo contrario: dilatación pupilar.
+Q|54|El DSM-5 no reconoce síndrome de abstinencia en:|los alucinógenos|los opiáceos|los estimulantes|Tampoco en los inhalantes.
+Q|53|Revivir alteraciones perceptivas sin haber consumido es característico de:|los alucinógenos|los sedantes|la cafeína|Es el trastorno perceptivo persistente por alucinógenos (flashbacks).
+Q|63|La mayoría de las personas abandona o consolida el consumo de drogas hacia los:|25 años|18 años|40 años|Es aún más claro a los 30.
+C|7|Droga y droga de abuso|Droga: toda sustancia que modifica funciones del organismo.\nDroga de abuso: se usa sin fin médico, para el placer, y puede causar dependencia y daño.
+C|14|Los 2 grupos de trastornos relacionados con sustancias (DSM-5)|Trastornos por consumo y trastornos inducidos por sustancias (intoxicación, abstinencia y otros trastornos mentales).
+C|17|Los 3 tipos de tolerancia adquirida|Farmacodinámica, farmacocinética o metabólica, y conductual o condicionada.
+C|18|Tolerancia aguda|Durante el propio consumo el efecto disminuye aunque la concentración en sangre siga alta.
+C|21|Drogas de acción corta y de acción larga|Corta: efecto rápido y abstinencia rápida e intensa.\nLarga: abstinencia más leve.
+C|22|Remisión inicial y continuada|Inicial: entre 3 y 12 meses sin cumplir criterios.\nContinuada: 12 meses o más.
+C|33|Trastorno depresivo y dependencia|Aparece en el 25 % de las personas con dependencia del alcohol y en el 50 % de las dependientes de drogas.
+C|44|Signos de intoxicación por cannabis|Inyección conjuntival, aumento del apetito, boca seca y taquicardia.
+C|49|«Luna de miel» y siguiente fase en la heroína|Primero se consume por el placer (refuerzo positivo). Después, para evitar la abstinencia (refuerzo negativo).
+C|51|Curso de la abstinencia de opiáceos|Empieza hacia las 8 horas, es máxima a los 2 o 3 días y desaparece a los 7 o 10. Parece una gripe.
+C|52|Los 2 grupos de alucinógenos del DSM-5|Fenciclidina y afines (como la ketamina), y otros alucinógenos (LSD, mescalina, MDMA).
+C|61|Rasgos de personalidad asociados al inicio del consumo|Impulsividad y búsqueda de sensaciones.
+C|62|¿Qué mantiene el consumo?|Sus consecuencias en los iguales, en la familia y en la propia persona.

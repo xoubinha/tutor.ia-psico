@@ -1,0 +1,34 @@
+X|53|A la hora de definir el autismo infantil, Leo Kanner consideró como síntoma principal:|La dificultad de relación con otras personas|La alteración grave en el desarrollo del lenguaje|La presencia de comportamientos repetitivos y estereotipados|Para Rutter, el síntoma principal eran las alteraciones del lenguaje.
+X|55|El síndrome de Rett:|Es exclusivo del sexo femenino|Puede darse tanto en hombres como en mujeres|Es una enfermedad ocasionada por factores ambientales|El profesor avisa de que es cuestionable: puede darse en varones, aunque suele ser letal.
+X|57|En las alteraciones lingüísticas de los niños autistas frecuentemente se encuentra afectado el lenguaje:|Verbal y no verbal (gestual)|Verbal, pero no el gestual|No verbal (gestual), pero no el verbal|También es escasa la comunicación intencional: mirada, sonrisa social y gestos.
+X|59|Actualmente, el «Trastorno del espectro del autismo» puede ser diagnosticado:|También en los adultos y ancianos que presenten los síntomas de este trastorno|Únicamente en la población infanto-juvenil|En niños cuya sintomatología se manifieste principalmente a través de alucinaciones y delirios|Por eso «autismo infantil» se sustituyó por «trastorno del espectro del autismo».
+X|61|La «ceguera mental», habitualmente asociada con los trastornos del neurodesarrollo, es un trastorno cognitivo en el que:|La persona es incapaz de atribuir un estado mental a sí mismo o a otras personas|La falta de visión, a nivel perceptivo, dificulta la interpretación del ambiente|Existe una alteración específica de los procesos perceptivos asociados al órgano de la vista|Es la carencia de teoría de la mente.
+X|63|Epidemiológicamente, el «Trastorno del espectro del autismo» (TEA):|Aparece con más frecuencia en niños que en niñas|Presenta una prevalencia semejante en ambos sexos|Desaparece en la etapa adulta|La proporción es de 4:1.
+X|65|Las conductas autolesivas pueden aparecer en:|El autismo, en niños con discapacidad intelectual y en la esquizofrenia|La esquizofrenia, pero no en el autismo|El autismo, pero no en las personas con discapacidad intelectual|No son exclusivas del TEA.
+Q|5|El primero en utilizar el término «autismo» fue:|Bleuler|Kanner|Asperger|Lo aplicó a pacientes con esquizofrenia. Kanner definió el autismo infantil.
+Q|21|Respecto al DSM-IV, el DSM-5 agrupa en un mismo criterio:|las alteraciones sociales y las de comunicación|las alteraciones sociales y los patrones repetitivos|las alteraciones del lenguaje y las sensoriales|Elimina además el trastorno del lenguaje como criterio.
+Q|21|El trastorno que queda excluido del TEA en el DSM-5, por su origen genético, es:|el síndrome de Rett|el síndrome de Asperger|el trastorno desintegrativo infantil|Los demás subtipos del DSM-IV se integraron en el TEA.
+Q|23|Sobre la edad de aparición, el DSM-5:|ya no exige que los síntomas aparezcan antes de los 3 años|exige que los síntomas aparezcan antes de los 3 años|exige que los síntomas aparezcan antes de los 12 años|Los 12 años son el límite del TDAH.
+Q|12|El patrón social de Wing y Gould en el que la persona interactúa de modo extraño y excéntrico es el:|activo|pasivo|aislado|El aislado evita la relación; el pasivo la soporta, pero no la busca.
+Q|14|Decir «mamá, él quiere un caramelo» para pedir algo para uno mismo es un ejemplo de:|inversión pronominal|ecolalia demorada|lenguaje metafórico|La ecolalia es repetir lo dicho por otros y no es específica del TEA.
+Q|17|La «hiperselectividad estimular» del TEA se entiende como un problema sobre todo:|atencional|auditivo|motor|Responde solo a un componente de la información sensorial. En la diapositiva pone «hipersensibilidad estimular».
+Q|33|Un niño habla con normalidad en casa y calla en el colegio, sin patrones repetitivos ni déficit social. Encaja mejor con:|mutismo selectivo|TEA|trastorno específico del lenguaje|La capacidad de habla se conserva en ciertos contextos.
+Q|34|Lo que diferencia el TEA del trastorno de la comunicación social (pragmático) es la presencia de:|patrones restrictivos y repetitivos|dificultades en la comunicación social|problemas en el uso del lenguaje|Si se cumplen criterios de TEA, prevalece este diagnóstico.
+Q|36|Frente a los rituales del TOC, los del TEA suelen vivirse con:|agrado, y resultan reconfortantes|desagrado, y buscan evitar un temor|indiferencia, y son involuntarios|En el TOC se asocian a conductas evitativas y preocupaciones.
+Q|40|La hipótesis bioquímica más citada en el TEA es el exceso de:|serotonina|dopamina|noradrenalina|Hiperserotoninemia, que afectaría a la formación de áreas corticales.
+Q|40|La concordancia del TEA en gemelos monocigóticos es aproximadamente del:|70 a 90 %|40 a 50 %|0 a 10 %|En dicigóticos es del 0 al 10 % y en hermanos no gemelos, del 4 %.
+Q|42|Centrarse en los detalles y no integrar la información en un todo es el núcleo de la teoría de:|la coherencia central débil|la mente|la empatía-sistematización|Es de Frith. Explica habilidades como memorizar listas.
+Q|43|Baron-Cohen completa la teoría de la empatía-sistematización con la hipótesis del:|cerebro masculino extremo|cerebro triuno|lóbulo frontal inmaduro|Baja empatía y alta sistematización.
+Q|45|Según la teoría magnocelular, en el TEA está alterado el procesamiento visual del:|movimiento|color|contraste cromático|La vía parvocelular, que procesa el color, está preservada.
+C|6|Los 3 grandes dominios de síntomas del TEA|Interacción social, comunicación, y patrones restrictivos y repetitivos de comportamiento, intereses o actividades.
+C|12|Los 3 patrones sociales de Wing y Gould|Aislado, pasivo y activo.
+C|16|Capacidad intelectual en el TEA|Aproximadamente la mitad tiene discapacidad intelectual asociada. Puede haber «islotes de habilidad».
+C|18|Señales de TEA durante el primer año|Poca interacción, ausencia de sonrisa social, no responder al nombre, no señalar ni mostrar, no imitar, no orientarse al rostro.
+C|19|Funciones ejecutivas más estudiadas en el TEA|Flexibilidad cognitiva, memoria de trabajo y control inhibitorio.
+C|24|Niveles de gravedad del TEA (DSM-5)|Requiere ayuda, requiere ayuda considerable y requiere ayuda muy considerable. Puede fluctuar.
+C|29|Prevalencia y edad de diagnóstico del TEA|En torno al 1 %, 4:1 en niños. Edad media del diagnóstico: 52 meses.
+C|32|Comorbilidades más frecuentes del TEA en niños|Trastornos de ansiedad, TDAH y trastorno negativista desafiante.
+C|30|Trastornos más frecuentes en adultos con TEA|Depresión y ansiedad. En general, la comorbilidad está infradiagnosticada.
+C|37|Las 2 dimensiones transdiagnósticas del TEA|Intolerancia sensorial y sensación de inacabado.
+C|40|Hallazgos neuroanatómicos en el TEA|Crecimiento cerebral acelerado hasta los 24 meses, menor conectividad intracortical y girificación atípica prefrontal y parietal.
+C|44|Teoría de las funciones ejecutivas en el TEA|Las alteraciones de conducta reflejan un déficit ejecutivo ligado a disfunción de los lóbulos frontales.

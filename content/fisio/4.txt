@@ -1,0 +1,55 @@
+Q|1|El término «homeostasis» fue propuesto por:|Walter Cannon|Jean Mayer|Hans Selye|Se refiere al mantenimiento de las variables internas dentro de límites estrechos.
+Q|1|Cuando la glucemia sube por encima del límite, el páncreas responde con:|más insulina y menos glucagón|más glucagón y menos insulina|más insulina y más glucagón|En la hipoglucemia ocurre lo contrario.
+Q|1|La conducta de ingesta se considera una conducta motivada:|primaria|secundaria|cultural|Viene de nacimiento y está ligada a la supervivencia. Las secundarias se aprenden.
+Q|2|La formación de glucógeno a partir de glucosa es una reacción:|anabólica|catabólica|homeostática|Sintetiza y acumula compuestos. La glucogenólisis, que lo descompone, es catabólica.
+Q|3|La tasa metabólica basal refleja:|el gasto energético mínimo para mantener el organismo|el gasto energético durante la actividad física|la energía que aportan los alimentos en un día|Se mide en reposo y en un ambiente neutro. Supone entre el 45 y el 70 % de la energía.
+Q|3|El nutriente que más energía aporta por gramo es:|el lípido|el hidrato de carbono|la proteína|9 kcal/g frente a 4. En conjunto, los hidratos aportan más porque se consumen más.
+Q|5|Las únicas células que utilizan la glucosa sin necesidad de insulina son:|las neuronas|los adipocitos|las fibras musculares|Por eso el SNC mantiene su aporte durante el ayuno.
+Q|6|En la fase de ayuno, el glucagón:|convierte el glucógeno en glucosa|convierte la glucosa en glucógeno|almacena los triglicéridos en los adipocitos|También libera ácidos grasos a partir de los triglicéridos. La insulina hace el proceso contrario.
+Q|8|La disminución del valor placentero de un alimento tras haberlo comido se llama:|saciedad sensorial específica|palatabilidad negativa|aversión condicionada|Dura aproximadamente 1 hora.
+Q|8|La teoría glucostática (Mayer, 1953) propone la existencia de glucorreceptores en:|el hipotálamo|el intestino delgado|el tejido adiposo|Hoy se conocen neuronas glucosensibles en ARQ, VMH, HL y en el NTS del tronco.
+Q|8|Los glucorreceptores del núcleo arqueado responden antes que los del VMH o el HL porque:|están junto al ventrículo, donde la barrera es más permeable|tienen una mayor cantidad de receptores de insulina|reciben la información por el nervio vago|Recogen información del líquido cefalorraquídeo y de los capilares de la eminencia media.
+Q|9|El péptido orexígeno liberado principalmente por el estómago es:|la grelina|la leptina|la colecistoquinina|Su señal llega al tronco del encéfalo por el nervio vago.
+Q|10|La colecistoquinina reduce sobre todo:|la cantidad y la duración de las comidas|la frecuencia de las comidas|el gasto energético tras las comidas|La libera el intestino delgado, en especial ante lípidos y proteínas.
+Q|10|El GLP-1 produce efecto saciante, principalmente, porque:|retrasa el vaciado gástrico|acelera el vaciado gástrico|estimula la secreción de glucagón|Además aumenta la insulina en presencia de glucosa e inhibe el glucagón.
+Q|10|La leptina es liberada principalmente por:|los adipocitos|el hígado|el páncreas|La codifica el gen ob, cuya mutación produce obesidad y diabetes tipo 2.
+Q|11|Las neuronas NPY/PRAG del núcleo arqueado se activan cuando:|la leptina y la insulina están bajas|la leptina y la insulina están altas|la grelina está baja y la leptina alta|Es la situación de balance energético deficiente. La grelina también las activa.
+Q|11|La PRAG aumenta la ingesta porque, sobre el receptor MC4R, actúa como:|antagonista|agonista|precursor|La MSH actúa como agonista del mismo receptor y frena la ingesta.
+Q|12|Las neuronas POMC/CART producen un efecto:|anorexígeno, a través de la MSH|orexígeno, a través de la MSH|orexígeno, a través de la PRAG|Se activan con niveles altos de leptina e insulina.
+Q|12|Señale el péptido que NO es orexígeno:|CRH|orexina|HCM|La CRH, la TRH y la oxitocina del PVH son anorexígenas. La HCM y la orexina, del hipotálamo lateral, son orexígenas.
+Q|13|Las neuronas NPY/PRAG y las POMC/CART:|se inhiben entre sí|se excitan entre sí|funcionan de forma independiente|La inhibición de POMC/CART por las NPY/PRAG está mediada por GABA.
+Q|14|Las neuronas de oxitocina del PVH proyectan al NTS y hacen que:|sea más sensible a las señales de saciedad|sea menos sensible a las señales de saciedad|deje de recibir señales del nervio vago|El resultado es una reducción de lo ingerido.
+Q|15|La potenciación entre un sabor y un olor aparece cuando el olor se presenta:|por vía retronasal y es familiar|por vía ortonasal y es familiar|por vía retronasal y es novedoso|Retronasal significa a través de la boca.
+Q|16|La vía mesolímbica va del ATV:|al núcleo accumbens|a la corteza prefrontal|al núcleo arqueado|La que llega a la corteza prefrontal es la mesocortical.
+Q|16|Si a una rata saciada se le ofrece otro alimento nuevo y apetitoso, la dopamina en el accumbens:|vuelve a aumentar|sigue disminuyendo|permanece estable|No ocurre si se repite el mismo alimento de la comida anterior.
+Q|17|La estructura que parece integrar la información energética y el valor hedónico de los alimentos es:|el hipotálamo lateral|el hipotálamo ventromedial|el núcleo del tracto solitario|Recibe información del ARQ y del sistema de recompensa.
+Q|18|La activación de los receptores 5-HT2C de las neuronas POMC tiene un efecto:|anorexígeno|orexígeno|nulo sobre la ingesta|También lo tiene la de los 5-HT1B en las neuronas PRAG.
+Q|18|En los primeros días de vida, la leptina actúa sobre todo como:|factor trófico para las conexiones hipotalámicas|señal de saciedad para el circuito ya formado|señal de hambre para el circuito en formación|Bouret y Simerly lo vieron en ratones: sin leptina la densidad de conexiones es menor.
+Q|19|La principal causa de la diabetes tipo 2 es:|la insulinorresistencia|la falta de glucagón|el exceso de leptina|Un impedimento en la unión de la insulina a su receptor limita la entrada de glucosa.
+Q|20|La hipótesis del fenotipo ahorrador relaciona el síndrome metabólico adulto con:|el bajo peso al nacer|la mutación del gen ob|la dieta hipercalórica infantil|El riesgo aumenta si después se vive en un ambiente con alta disponibilidad calórica.
+Q|21|La relación entre el peso al nacer y el IMC adulto tiene forma de:|U|línea recta ascendente|línea recta descendente|Tanto el bajo como el alto peso al nacer se asocian a mayor IMC adulto.
+Q|21|La mutación génica más frecuente en la obesidad humana, entre las que afectan a un solo gen, es la del:|receptor MC4R|gen de la leptina|gen SRY|Un 2 a 6 %. La del gen de la leptina se ha detectado en muy pocas personas. El FTO se asocia a incrementos de peso pequeños.
+Q|22|El orlistat (Xenical) actúa:|reduciendo la absorción de grasas|retrasando el vaciado gástrico|aumentando el gasto energético|Impide que los triglicéridos se transformen en ácidos grasos; reduce la absorción en torno al 30 %.
+Q|22|La semaglutida (Ozempic) produce saciedad porque es:|un análogo del GLP-1|un inhibidor de las lipasas|un análogo de la grelina|Ojo: la diapositiva dice «antagonista» del receptor de GLP-1, pero los efectos que describe son los de un agonista, y así es como actúa.
+Q|23|En el modelo ABA (anorexia basada en la actividad), los roedores:|comen 1 hora al día y tienen acceso a una rueda las otras 23|comen a voluntad y tienen acceso a una rueda 1 hora al día|comen 1 hora al día y no tienen acceso a la rueda|Los animales corren muchísimo y pierden peso.
+Q|24|Respecto a la anorexia, en la bulimia nerviosa los resultados de los estudios genéticos:|son menos claros, lo que sugiere más peso del ambiente|son más claros, lo que sugiere menos peso del ambiente|son idénticos, con el mismo peso del ambiente|También se ha propuesto una disfunción serotoninérgica y menor activación prefrontal lateral.
+C|1|Conducta motivada|Respuestas dirigidas a un objetivo cuya ejecución depende de fuerzas que actúan desde dentro y fuera del cuerpo.
+C|2|Retroalimentación negativa|Mecanismo que, como un termostato, detecta una desviación y pone en marcha la corrección. Explica solo en parte la conducta de ingesta.
+C|2|Reacciones anabólicas y catabólicas|Anabólicas: sintetizan y acumulan, con gasto de energía.\nCatabólicas: descomponen y liberan energía.
+C|3|Aminoácidos esenciales|Los que el organismo no puede sintetizar, o no en cantidad suficiente, y deben obtenerse de la dieta.
+C|5|¿Dónde se almacena cada nutriente?|Glucosa: hígado (y músculos) como glucógeno.\nÁcidos grasos: tejido adiposo.\nProteínas: libres en sangre o en el hígado.
+C|6|Las 2 funciones de la insulina|Facilitar la entrada y el uso de glucosa en las células, y transformar la glucosa sobrante en glucógeno (y triglicéridos).
+C|7|Factores que inician la ingesta|Externos: ritmos circadianos, determinantes sociales y factores sensoriales.\nInternos: niveles de nutrientes y péptidos gastrointestinales.
+C|8|Palatabilidad|Valor hedónico o placentero que proporciona un alimento al ingerirlo.
+C|9|Péptidos periféricos que señalan el cese de la ingesta|Colecistoquinina, GLP-1, insulina y leptina.
+C|10|Las vías por las que el GLP-1 llega al cerebro|Cruza la barrera hematoencefálica hasta ARQ y PVH, y viaja por el nervio vago hasta el NTS. Las neuronas del NTS también lo producen.
+C|14|Péptidos orexígenos|Grelina, NPY, PRAG, HCM y orexina.
+C|14|Péptidos anorexígenos|Leptina, insulina, CCK, GLP-1, POMC, CART, α-MSH, CRH, TRH y oxitocina.
+C|13|¿Por qué al sistema MC4R se le llama el «corazón» de la regulación hipotalámica de la ingesta?|Sobre los mismos receptores actúan la PRAG (antagonista, más ingesta) y la MSH (agonista, menos ingesta).
+C|14|Circuito local NTS y vago|El NTS recibe las señales digestivas por el vago y responde a través del núcleo motor dorsal del vago.
+C|15|Teoría del incentivo positivo|La experiencia previa placentera con la comida es un desencadenante fundamental de la ingesta, aunque no haya déficit energético.
+C|17|Péptidos de la ingesta y sistema de recompensa|Orexígenos como la grelina activan el ATV y el accumbens. Anorexígenos como leptina e insulina inhiben ese circuito.
+C|19|Síndrome metabólico|Conjunto de obesidad, diabetes, hipertensión, hiperlipidemia y arteriosclerosis, con la insulinorresistencia como eje.
+C|22|Los 3 mecanismos de los fármacos contra la obesidad|Producir saciedad, disminuir la absorción de nutrientes y aumentar el gasto energético.
+C|22|Factores de la anorexia nerviosa: predisponentes y desencadenantes|Predisponentes: genéticos y biológicos.\nDesencadenantes: estrés, cambios de la adolescencia y factores culturales.
+C|23|Rasgos de personalidad frecuentes en la anorexia nerviosa|Perfeccionismo, tendencia al aislamiento, baja autoestima y necesidad obsesiva de control. Suelen persistir tras la recuperación.

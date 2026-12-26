@@ -1,0 +1,62 @@
+Q|1|Rosenzweig demostró que el ambiente enriquecido produce:|aumento del peso y grosor de la corteza occipital|regeneración de los axones hacia su destino original|pérdida de respuesta en la corteza visual|La regeneración axonal específica es de Sperry; la privación visual, de Hubel y Wiesel.
+Q|1|Hubel y Wiesel mostraron, con gatos privados de visión, la importancia de:|el período crítico|la neurogénesis adulta|la reconsolidación|Las neuronas visuales necesitan estimulación adecuada en ese período.
+Q|2|Según el principio de Hebb, una sinapsis se refuerza cuando:|las neuronas pre y postsináptica se activan a la vez|la neurona presináptica se activa sin la postsináptica|la neurona postsináptica recibe estimulación de baja frecuencia|La activación repetida y conjunta aumenta la eficacia sináptica.
+Q|3|El circuito trisináptico del hipocampo sigue este orden:|giro dentado, CA3, CA1|CA1, CA3, giro dentado|CA3, giro dentado, CA1|Corteza entorrinal → (vía perforante) giro dentado → (fibras musgosas) CA3 → (colaterales de Schaffer) CA1 → subículo.
+Q|12|Las fibras que conectan CA3 con CA1 son:|las colaterales de Schaffer|las fibras musgosas|la vía perforante|Las musgosas van del giro dentado a CA3 y la perforante, de la entorrinal al giro dentado.
+Q|4|En reposo, el canal del receptor NMDA está bloqueado por:|magnesio|calcio|sodio|La despolarización producida a través de los AMPA lo expulsa y permite la entrada de Ca²⁺.
+Q|4|El ion imprescindible en la neurona postsináptica para inducir la PLP es:|el calcio|el potasio|el cloro|Se une a la calmodulina y activa la CaMKII.
+Q|4|La activación de la CaMKII provoca:|la inserción de más receptores AMPA en la membrana|la retirada de receptores AMPA de la membrana|el bloqueo de los receptores NMDA por magnesio|También aumenta la conductancia de los receptores.
+Q|5|Señale la afirmación correcta sobre la PLP:|la inducción depende de NMDA y el mantenimiento de AMPA|la inducción depende de AMPA y el mantenimiento de NMDA|la inducción y el mantenimiento dependen de NMDA|El mantenimiento requiere además síntesis de proteínas y cambios estructurales.
+Q|5|El factor de transcripción que regula genes como el BDNF en la PLP es:|CREB|calcineurina|cofilina|El BDNF hace crecer espinas y estabiliza sinapsis.
+Q|7|La RhoA favorece el crecimiento de las espinas dendríticas porque inhibe:|la cofilina|la profilina|la calmodulina|La cofilina despolimeriza la actina. Al inhibirla, los filamentos se mantienen.
+Q|7|El síndrome de X frágil se debe a la falta de la proteína:|FMRP|BDNF|CREB|Mutación del gen FMR1. Hay más densidad de espinas, pero inmaduras.
+Q|8|El óxido nítrico actúa en la PLP como:|mensajero retrógrado|neurotransmisor vesicular|receptor de membrana|Va de la neurona postsináptica a la presináptica y aumenta la liberación de glutamato.
+Q|8|Señale la opción INCORRECTA sobre el óxido nítrico:|Se almacena en vesículas sinápticas|Atraviesa con facilidad la membrana|Tiene una vida media de pocos segundos|Se libera en cuanto se sintetiza y actúa directamente sobre componentes intracelulares.
+Q|8|La depresión a largo plazo se induce con estimulación de:|baja frecuencia, inferior a 1 Hz|alta frecuencia, superior a 10 Hz|cualquier frecuencia, si es prolongada|La alta frecuencia produce PLP.
+Q|9|Cuando entra poco Ca²⁺ en la espina se activan:|fosfatasas como la calcineurina, y hay DLP|quinasas como la CaMKII, y hay PLP|quinasas como la PKA, y hay DLP|Las fosfatasas quitan fosfatos y se retiran receptores AMPA.
+Q|9|En la enfermedad de Alzheimer, los oligómeros de beta-amiloide:|favorecen la DLP e inhiben la PLP|favorecen la PLP e inhiben la DLP|bloquean por igual la PLP y la DLP|Provocan la internalización de receptores AMPA y la sobreactividad de la calcineurina.
+Q|9|Según la hipótesis de etiquetado y captura, un recuerdo débil se vuelve duradero si:|un evento fuerte cercano aporta proteínas de plasticidad|se repite el mismo estímulo débil al día siguiente|la etiqueta se mantiene activa durante una semana|La etiqueta dura entre 90 y 120 minutos como máximo.
+Q|11|Tras la lobectomía bilateral, H.M. conservó:|la memoria procedimental|la capacidad de formar recuerdos episódicos|los recuerdos inmediatamente previos a la operación|Tenía amnesia anterógrada grave y retrógrada con gradiente temporal.
+Q|11|El gradiente temporal de la amnesia retrógrada significa que se conservan mejor los recuerdos:|más remotos|más recientes|más emocionales|Sugiere que con el tiempo se independizan del hipocampo.
+Q|11|La información sobre el lugar y el contexto llega al hipocampo por la corteza:|parahipocampal|perirrinal|orbitofrontal|La perirrinal se activa con objetos o eventos concretos: el «qué».
+Q|13|La recuperación de un recuerdo completo a partir de una pista parcial depende sobre todo de:|CA3|CA1|el subículo|La pista reactiva en CA3 el patrón de la codificación.
+Q|13|Para la teoría del trazo múltiple, el hipocampo:|sigue participando cada vez que se recuerda|deja de ser necesario con el tiempo|solo interviene en la memoria semántica|La teoría estándar propone que los recuerdos antiguos pasan a depender solo de la corteza.
+Q|14|El proceso rápido que refuerza las conexiones activadas durante el aprendizaje es la consolidación:|celular o sináptica|de sistemas|semántica|La de sistemas es lenta y reorganiza el recuerdo entre hipocampo y corteza.
+Q|14|La reconsolidación se inicia tras:|reactivar una memoria ya existente|adquirir información por primera vez|olvidar por completo una memoria|Depende de la síntesis de proteínas y permite actualizar recuerdos cuando hay información nueva relevante.
+Q|16|Sobre el aprendizaje durante el sueño, se ha visto que:|es posible, pero genera memorias implícitas|es imposible, porque el cerebro se desconecta|es posible y se recuerda de forma consciente|Por ejemplo, humo de tabaco con olores aversivos redujo el consumo en más de un 30 %.
+Q|17|En los taxistas londinenses, el hipocampo es mayor en su zona:|posterior|anterior|media|El aumento correlaciona con los años de experiencia.
+Q|17|Las células de lugar fueron descritas por O'Keefe en:|el hipocampo|la corteza entorrinal|la corteza parietal|Cada una dispara cuando el animal está en una zona concreta: su campo de posición.
+Q|18|Las neuronas que se activan en múltiples puntos regulares del espacio y permiten estimar distancias son las células de:|rejilla|límite|lugar|Están en la corteza entorrinal medial y el subículo.
+Q|19|Durante el sueño, la información pasa del hipocampo a la corteza cuando los ripples coinciden con:|los husos en la fase «up» de las ondas lentas|los husos en la fase «down» de las ondas lentas|las ondas PGO del sueño REM|La coincidencia refuerza las sinapsis corticales.
+Q|19|El sueño de ondas lentas y el sueño REM favorecen, respectivamente, la consolidación:|de sistemas y sináptica|sináptica y de sistemas|implícita y semántica|En ondas lentas pasa la información a la corteza; en REM se ajustan las sinapsis.
+Q|20|En el adulto se generan neuronas nuevas en la zona subventricular y en:|el giro dentado del hipocampo|la corteza prefrontal|la amígdala basolateral|El estrés, la privación de sueño y el alcohol la perjudican.
+Q|20|Las neuronas nuevas del hipocampo sobreviven más si:|hay aprendizaje entre 1 y 2 semanas después de nacer|hay aprendizaje varios meses después de nacer|hay ejercicio, aunque no haya aprendizaje|Es una ventana crítica. Cuanto más difícil es la tarea, más sobreviven.
+Q|21|Para marcar solo las neuronas activas durante un aprendizaje se utiliza:|c-Fos|BDNF|calmodulina|Combinado con canalrodopsina-2 permite reactivar el engrama con luz.
+Q|22|Que un ratón con Alzheimer recuerde al activar su engrama con luz indica que falla:|la recuperación|el almacenamiento|la percepción|El recuerdo seguía guardado.
+Q|22|La neurona tiene más probabilidad de formar parte de un engrama si tiene:|más CREB y excitabilidad|menos CREB y excitabilidad|más cofilina y calcineurina|Es la asignación neuronal (neuronal allocation).
+Q|24|En el modelo integrador, el centro semántico (hub) se sitúa en:|el lóbulo temporal anterior|el hipocampo|la corteza prefrontal|El modelo solo distribuido no admite un centro coordinador.
+Q|25|El síntoma característico de la demencia semántica es:|la anomia|la amnesia episódica|la apraxia|La memoria episódica se conserva. Hay atrofia del lóbulo temporal anterior, mayor en el izquierdo.
+Q|26|El déficit más temprano en la enfermedad de Alzheimer es el de la memoria:|episódica|semántica|procedimental|La semántica se afecta después y en menor medida.
+Q|27|El proceso por el que un recuerdo episódico pierde su contexto y queda como conocimiento general es la:|semantización|reconsolidación|asignación neuronal|De «quién me lo dijo y cuándo» a «los pájaros vuelan».
+C|1|Aprendizaje y memoria|Aprendizaje: adquisición de información.\nMemoria: retención de esa información (almacenamiento y recuperación).
+C|2|Engrama|Huella física del recuerdo: circuito estable de neuronas con conexiones reforzadas que codifica una experiencia.
+C|2|Los 3 factores de los que depende la fuerza de una sinapsis|Vesículas disponibles y moléculas de NT por vesícula, probabilidad de liberación y número de receptores postsinápticos.
+C|3|Memoria a corto y a largo plazo: base celular|Corto plazo: modifica proteínas ya existentes (cambio funcional).\nLargo plazo: requiere transcripción de genes y síntesis de proteínas (cambio estructural).
+C|4|Receptores AMPA y NMDA|AMPA: deja pasar Na⁺ y K⁺ al unirse el glutamato.\nNMDA: necesita además despolarización que expulse el Mg²⁺; deja pasar Ca²⁺.
+C|4|Secuencia de inducción de la PLP|Glutamato → AMPA → despolarización → sale Mg²⁺ del NMDA → entra Ca²⁺ → calmodulina → CaMKII → más AMPA.
+C|5|Cambios estructurales de la PLP en las espinas|Aumento de tamaño, sinapsis perforadas y mayor número de espinas.
+C|7|Cofilina y profilina|Cofilina: despolimeriza la actina.\nProfilina: favorece que se forme.
+C|9|Quinasas y fosfatasas en la plasticidad|Mucho Ca²⁺: quinasas (CaMKII, PKA), añaden fosfatos, PLP.\nPoco Ca²⁺: fosfatasas (calcineurina, PP1), los quitan, DLP.
+C|9|Etiquetado y captura sináptica|Etiquetar: un estímulo débil marca la sinapsis.\nCapturar: un evento fuerte genera proteínas de plasticidad, que solo entran en las espinas marcadas.
+C|10|Formación hipocampal|Hipocampo (CA1 a CA3), giro dentado y subículo.
+C|13|Teoría estándar y teoría del trazo múltiple|Estándar: el recuerdo pasa a la corteza y el hipocampo deja de hacer falta.\nTrazo múltiple: cada recuerdo crea un nuevo trazo hipocampo-corteza.
+C|15|Los 3 procesos de la formación de la memoria|Codificación, consolidación y recuperación.
+C|14|¿Por qué las memorias remotas contienen más errores?|El hipocampo reconstruye la escena con elementos corticales y puede añadir otros relacionados que luego se reconsolidan.
+C|17|Mapas cognitivos de Tolman|Los animales no aprenden solo respuestas automáticas: crean una representación mental del entorno.
+C|18|Los 5 tipos de células del «GPS» cerebral|De lugar, de rejilla, de dirección de la cabeza, de límite y del tiempo.
+C|19|Hipótesis de la homeostasis sináptica y memoria|En el sueño de ondas lentas se reducen las sinapsis no importantes y se mantienen las relevantes.
+C|22|Asignación neuronal y asignación sináptica|Neuronal: qué neuronas entran en el engrama (excitabilidad, CREB).\nSináptica: qué sinapsis, por etiquetado y captura.
+C|23|Memoria semántica|Conocimiento general de objetos, palabras, hechos y personas, sin referencia al tiempo ni al lugar y compartido por una cultura.
+C|24|Modelo distribuido y modelo integrador|Distribuido: el concepto surge de áreas sensoriales y motoras conectadas, sin centro.\nIntegrador: añade un hub amodal en el lóbulo temporal anterior.
+C|26|¿Qué significa que el hub es amodal?|Que no guarda rasgos sensoriales: integra y compara significados (gambas y vieiras son marisco aunque no se parezcan).
+C|27|Teoría de la memoria relacional|El hipocampo no guarda cosas, sino relaciones entre elementos. Sirve a la memoria episódica y a la semántica.

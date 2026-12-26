@@ -1,0 +1,34 @@
+X|111|Respecto al juego patológico, la mayoría de los estudios señalan una prevalencia mayor en:|Adolescentes|Adultos|Niños|Se relaciona con la promoción del juego online.
+X|117|La conducta de «caza» forma parte de los criterios diagnósticos del:|Trastorno por juegos de apuestas|Trastorno delirante|Trastorno de bulimia|Es volver a jugar para intentar recuperar lo perdido.
+X|123|Respecto al trastorno de juegos de apuestas (TJA), el DSM-5 indica que la comisión de actos ilegales es:|Un indicador de gravedad de esta patología|Un criterio para su diagnóstico|La consecuencia de un episodio maníaco|Se retiró como criterio porque solo la cumplía el 25 % de las personas con el trastorno.
+Q|67|En el DSM-5, el trastorno de juego por internet figura:|en las condiciones que requieren más estudio|junto a los trastornos por consumo de sustancias|entre los trastornos del control de los impulsos|En la CIE-11 sí es un diagnóstico propio (gaming disorder).
+Q|71|Cuando apareció en el DSM-III, el juego patológico se clasificó como trastorno:|del control de los impulsos|relacionado con sustancias|obsesivo-compulsivo|En el DSM-5 pasó a los trastornos adictivos.
+Q|72|El DSM-5 exige para el trastorno de juego, en 12 meses, al menos:|4 de 9 criterios|5 de 10 criterios|2 de 11 criterios|En el DSM-IV eran 5 de 10.
+Q|73|El trastorno de juego no se diagnostica si la conducta se explica mejor por:|un episodio maníaco|un episodio depresivo|un trastorno de ansiedad|Es el criterio B.
+Q|74|Los juegos más frecuentes entre los jugadores problemáticos son:|las máquinas de juego y el juego online|las loterías y las quinielas|los casinos y el bingo|En la población general, loterías y rascas.
+Q|76|El «efecto telescópico» en las mujeres con problemas de juego consiste en:|inicio más tardío y progresión más rápida|inicio más temprano y progresión más lenta|inicio más temprano y progresión más rápida|Juegan más por escape y en juegos de azar puro.
+Q|80|El trastorno de juego no se considera un TOC porque, al principio, el juego es:|placentero|desagradable|involuntario|En el TOC las conductas son egodistónicas.
+Q|80|En los jugadores online predominan los trastornos de personalidad del clúster:|C|B|A|En los tradicionales y subclínicos prevalece el B.
+Q|85|La dimensión de personalidad más relacionada con el trastorno de juego es:|la impulsividad|el neuroticismo|la extraversión|En las demás los resultados son inconsistentes.
+Q|86|En el modelo de Blaszczynski y Nower, el jugador vulnerable es el que:|juega para modular estados afectivos previos|juega por la simple exposición al juego|presenta rasgos antisociales e impulsivos|Son los tres itinerarios del modelo.
+Q|90|Los programas de refuerzo que más utilizan los juegos de azar son los de:|razón variable|razón fija|intervalo fijo|Producen las tasas de respuesta más altas.
+Q|90|Las «casi ganancias» (near miss):|motivan a seguir jugando, aunque son pérdidas|reducen la conducta de juego por la frustración|solo influyen si van seguidas de un premio|Activan los mismos circuitos que la recompensa.
+Q|90|Las tragaperras son más adictivas que la lotería sobre todo por:|la inmediatez de la recompensa|la cuantía de los premios|la publicidad que reciben|El valor de la recompensa aumenta cuanto más cerca está de la conducta.
+Q|91|«Hace mucho que no sale el rojo, así que ahora toca» es un ejemplo de:|falacia del jugador|ilusión de control|sesgo retrospectivo|La ilusión de control es creer que se puede influir en el resultado.
+Q|92|Creer, tras el resultado, que «ya lo sabía» es el sesgo:|retrospectivo|de fabulación|de representatividad|Es una explicación a posteriori.
+Q|95|El DSM-5 propone para el trastorno por videojuegos un mínimo de:|5 de 9 síntomas en 12 meses|4 de 9 síntomas en 12 meses|3 de 9 síntomas en 6 meses|No confundir con el juego de apuestas: 4 de 9.
+Q|97|Los videojuegos con mayor potencial adictivo son:|los MMORPG|los de un solo jugador|los educativos|Rol multijugador masivo en línea: no tienen final y siguen aunque no estés conectado.
+Q|102|En el modelo de Davis, la vulnerabilidad previa, como la depresión, es un factor:|distal|proximal|de mantenimiento|Las cogniciones desadaptativas son factores proximales.
+Q|105|En el modelo tripartito de Wei, el sistema reflexivo está:|hipoactivo|hiperactivo|intacto|El impulsivo está hiperactivo y el interoceptivo interpreta el malestar como necesidad de jugar.
+C|67|Adicción comportamental|Dependencia de una conducta, similar a la de las drogas, pero sin sustancia química externa.
+C|67|Gambling y gaming|Gambling: juego de apuestas.\nGaming: videojuegos.
+C|72|Gravedad del trastorno de juego (DSM-5)|Leve: 4 o 5 criterios. Moderado: 6 o 7. Grave: 8 o 9.
+C|72|Criterios compartidos por el juego y las sustancias|Tolerancia, abstinencia, pérdida de control y consecuencias negativas.
+C|76|Motivación para jugar: mujeres y hombres|Mujeres: afrontar emociones negativas, escape o aburrimiento.\nHombres: excitación por el riesgo y la competición.
+C|83|Los 3 bloques del modelo teórico del juego|Antecedentes distantes, antecedentes inmediatos y consecuencias del juego.
+C|87|Disponibilidad y accesibilidad|Disponibilidad: que el juego exista en el entorno.\nAccesibilidad: lo fácil que resulta implicarse en las apuestas.
+C|89|Circuito cerebral que activa el juego|Área tegmental ventral, núcleo accumbens y corteza orbitofrontal, igual que las drogas.
+C|90|Big win|Premio muy elevado al empezar a jugar. Aumenta la persistencia y la resistencia a la extinción.
+C|94|High engagement|Alta implicación en los videojuegos sin que llegue a ser disfuncional.
+C|102|Uso patológico de internet específico y generalizado (Davis)|Específico: centrado en una actividad concreta.\nGeneralizado: el problema es internet en global.
+C|104|Las 3 esferas del modelo de Dong y Potenza|Motivacional, de control ejecutivo y de toma de decisiones.

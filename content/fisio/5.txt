@@ -1,0 +1,56 @@
+Q|1|El componente de la emoción que consiste en la experiencia subjetiva o sentimiento es el:|vivencial|conductual|fisiológico|El fisiológico son las reacciones del organismo; el conductual, las acciones.
+Q|2|La idea de que la expresión emocional es innata, universal y adaptativa fue defendida por:|Darwin|Margaret Mead|Schachter|Mead sostenía que las expresiones estaban determinadas por la cultura.
+Q|3|Las seis emociones básicas de Ekman son felicidad, miedo, asco, ira, tristeza y:|sorpresa|vergüenza|desprecio|Las identificó por sus expresiones faciales reconocibles en distintas culturas.
+Q|3|Las microexpresiones se llaman así por su:|cortísima duración|escasa amplitud|dificultad para verlas|Son involuntarias y no pueden falsificarse.
+Q|3|Jack y cols. proponen que las emociones básicas son 4 porque comparten el inicio de su expresión:|miedo con sorpresa y asco con ira|miedo con asco e ira con tristeza|sorpresa con alegría y asco con tristeza|En miedo y sorpresa se abren los ojos; en asco e ira se arruga la nariz.
+Q|3|Según Schachter y Singer, la emoción resulta de:|una activación inespecífica y su valoración cognitiva|una activación específica para cada emoción|una valoración inconsciente previa a la activación|La misma activación puede interpretarse como miedo o como ilusión.
+Q|4|Para Magda Arnold, la emoción se produce por:|una evaluación inconsciente del estímulo|una reflexión consciente sobre el estímulo|la percepción de los cambios corporales|El sentimiento es posterior: reflexión consciente sobre esa valoración.
+Q|4|El músculo que permite distinguir una sonrisa auténtica de una forzada es:|el orbicular|el cigomático mayor|el frontal|Duchenne vio que solo se contrae con placer verdadero. El cigomático puede moverse a voluntad.
+Q|4|Un paciente no puede sonreír cuando se lo piden, pero sonríe si algo le hace gracia. Presenta parálisis facial:|intencional|emocional|completa|Se debe a lesión de la corteza motora primaria o de sus conexiones con el nervio facial.
+Q|4|La parálisis facial emocional puede deberse a lesiones en:|la ínsula, la sustancia blanca frontal o el tálamo|la corteza motora primaria o sus conexiones|la corteza visual o el giro fusiforme|El paciente mueve la cara a voluntad, pero no al sentir una emoción genuina.
+Q|5|Según la hipótesis de la valencia:|el HD procesa las negativas y el HI las positivas|el HI procesa las negativas y el HD las positivas|el HD procesa todas las emociones|La superioridad del HD en todas ellas es la hipótesis del hemisferio derecho.
+Q|5|La frase «estamos tristes porque lloramos» resume la teoría de:|James-Lange|Cannon-Bard|Schachter-Singer|La percepción de los cambios corporales produce la experiencia emocional.
+Q|6|Según Cannon y Bard, la experiencia emocional y la reacción fisiológica:|ocurren a la vez y de forma independiente|ocurren en serie: primero la fisiológica|ocurren en serie: primero la experiencia|Es la alternativa a James-Lange.
+Q|6|Que los betabloqueantes reduzcan la ansiedad al hablar en público apoya la teoría de:|James-Lange|Cannon-Bard|Papez|Sin síntomas periféricos disminuye la percepción de ansiedad.
+Q|7|El orden de las fases del Síndrome General de Adaptación es:|alarma, resistencia, agotamiento|resistencia, alarma, agotamiento|alarma, agotamiento, resistencia|En la alarma se liberan adrenalina y cortisol.
+Q|8|En el circuito de Papez, la «vía del pensamiento» va del tálamo a:|la corteza cingulada|los cuerpos mamilares|la amígdala|La «vía del sentimiento» llega a los cuerpos mamilares del hipotálamo.
+Q|9|En el cerebro triuno de MacLean, los estados emocionales dependen del:|sistema límbico|paleoncéfalo|neocórtex|El reptiliano regula la supervivencia y el neocórtex la cognición. Hoy se cuestiona esa división tan independiente.
+Q|10|La activación del sistema simpático produce:|dilatación pupilar y aumento de la glucosa en sangre|constricción pupilar y estimulación digestiva|dilatación pupilar y estimulación digestiva|Prepara para el estrés o el peligro; el parasimpático actúa en la relajación.
+Q|11|El nervio vago es el par craneal:|X|V|XII|V es el trigémino y XII el hipogloso.
+Q|12|La única información sensorial que no hace su primera estación en el tálamo es la:|olfativa|visual|auditiva|El resto de los sentidos llega al tálamo antes de repartirse.
+Q|13|En el condicionamiento del miedo de LeDoux, el sonido y la descarga convergen en la amígdala:|lateral|central|basomedial|Desde ahí se proyecta al núcleo central, que inicia la respuesta por el hipotálamo y el tronco.
+Q|13|LeDoux concluyó que la experiencia consciente de miedo se produce en:|la corteza cerebral|la amígdala|el hipotálamo|Si se lesiona la amígdala se pierde la respuesta, pero la experiencia de miedo puede seguir.
+Q|14|El daño en la ínsula anterior puede producir:|déficits en la conciencia emocional, como alexitimia|pérdida de la sensibilidad al dolor físico|dificultades de planificación y razonamiento|La anterior integra sensaciones, emociones y cognición; la posterior se ocupa de movimientos y dolor.
+Q|15|Un paciente con CI normal toma malas decisiones porque las emociones no le orientan. La lesión estará en la corteza prefrontal:|ventromedial|dorsolateral|rostromedial|La dorsolateral se ocupa de las funciones ejecutivas.
+Q|15|El «secuestro amigdalino» ocurre cuando:|la amígdala supera la inhibición prefrontal|la corteza prefrontal inhibe la amígdala|la amígdala deja de recibir información talámica|Las emociones anulan la capacidad de pensar.
+Q|16|Las lesiones de la corteza cingulada anterior producen sujetos:|apáticos y sin iniciativa|impulsivos y groseros|hipervigilantes y ansiosos|Afectan a las capacidades volitivas y a la espontaneidad.
+Q|18|En la hipótesis del marcador somático, el sentimiento es:|la experiencia mental de los cambios corporales|el conjunto de cambios corporales automáticos|la valoración inconsciente del estímulo|La emoción son las respuestas corporales automáticas; el sentimiento requiere conciencia.
+Q|19|Una mayor variabilidad cardíaca se asocia con:|más memoria y capacidad atencional|menos memoria y más ansiedad|peor inteligencia emocional|Es uno de los hallazgos de la neurociencia del cuerpo.
+Q|20|Prestar atención a la respiración:|reduce la activación de la amígdala y la integra con la corteza frontal|aumenta la activación de la amígdala y la separa de la corteza frontal|reduce la activación prefrontal y aumenta la de la amígdala|El complejo pre-Bötzinger controla el ritmo respiratorio y se conecta con los sistemas de vigilia.
+Q|22|En la teoría polivagal, la seguridad y el trato social dependen del:|vago ventral mielinizado|vago dorsal no mielinizado|sistema simpático|El simpático corresponde al peligro (lucha o huida) y el vago dorsal a la inmovilización.
+Q|22|Jaak Panksepp es conocido por:|crear la neurociencia afectiva|formular la teoría polivagal|proponer el marcador somático|Propuso 7 sistemas emocionales básicos.
+Q|23|Son terapias con procesos «top-down»:|la TCC y la psicodinámica|las basadas en mindfulness|las corporales y experienciales|Actúan primero sobre la cognición (cortical). Las de tercera generación y corporales son bottom-up.
+Q|25|El maltrato en la infancia se ha asociado con una amígdala:|hipertrofiada e hiperactivada|atrofiada e hipoactivada|de tamaño normal e hipoactivada|También con hipoactividad prefrontal y menor volumen del hipocampo posterior.
+Q|26|En el estudio que comparó EMDR, brainspotting y escaneo corporal:|las tres resultaron efectivas|solo resultó efectiva la EMDR|ninguna resultó efectiva|El brainspotting destacó en ansiedad y el escaneo corporal en depresión. Son técnicas aún en experimentación.
+C|1|Emoción|Alteración del ánimo acompañada de cambios somáticos que impulsa a la acción para recuperar la homeostasis.
+C|1|Los 3 componentes de la emoción|Fisiológico (qué pasa en el cuerpo), conductual (qué haces) y vivencial (qué sientes).
+C|2|Las 3 funciones de las emociones|Supervivencia, comunicación, y autoconocimiento y guía para la acción.
+C|2|Causas del desajuste emocional|Desconexión de las propias emociones, interpretación desajustada, mala autorregulación e intolerancia a la frustración.
+C|5|Hipótesis de la valencia modificada|La corteza prefrontal se especializa por valencia (izquierda positiva, derecha negativa). En el resto de las estructuras domina el hemisferio derecho.
+C|5|Retroalimentación facial (Strack)|La propia expresión facial influye en cómo nos sentimos: las viñetas resultan más graciosas al adoptar una postura de sonrisa.
+C|8|Los 3 niveles de Hughlings Jackson|Inferior: movimientos automáticos (médula).\nMedio: área motora cortical.\nSuperior: área prefrontal, que puede inhibir a los inferiores.
+C|8|Circuito de Papez|Hipocampo, giro cingulado, hipotálamo, núcleo talámico anterior y sus conexiones.
+C|11|Interocepción|Capacidad de detectar y procesar señales del interior del cuerpo. El nervio vago es clave.
+C|11|Nervios mielinizados y no mielinizados|Mielinizados: señales rápidas y precisas.\nNo mielinizados: señales más lentas.
+C|14|Ínsula anterior y posterior|Anterior: sensaciones corporales, emociones y su integración cognitiva.\nPosterior: movimientos corporales y dolor.
+C|15|Funciones de la corteza prefrontal dorsolateral|Memoria de trabajo, atención selectiva, planificación, flexibilidad cognitiva, formación de conceptos y metacognición.
+C|15|Phineas Gage|Tras su lesión prefrontal se volvió inestable, grosero e inconstante. Hizo plantear el papel de esta corteza en la emoción y la personalidad.
+C|16|Modelo de Dixon: corteza orbitofrontal lateral y medial|Lateral: evalúa sensaciones exteroceptivas.\nMedial: evalúa memorias episódicas y eventos futuros imaginados.
+C|17|Focusing (Gendlin)|Prestar atención a las señales del cuerpo hasta que se forma la «sensación sentida», de la que surgen nuevos significados.
+C|18|Hipótesis del marcador somático|La experiencia deja una respuesta corporal grabada que reaparece en situaciones parecidas y guía la decisión, sea consciente o no.
+C|19|Eje microbiota-intestino-cerebro|La microbiota influye en el SNC y en el ánimo, en parte por la serotonina y el nervio vago.
+C|20|Conectoma y psiconectoma|Conectoma: mapa de las conexiones neuronales.\nPsiconectoma: los procesos psicológicos como red dinámica en la que todo se influye.
+C|22|Los 3 estados de la teoría polivagal|Seguridad: vago ventral.\nPeligro: simpático (lucha o huida).\nAmenaza extrema: vago dorsal (inmovilización).
+C|23|Co-regulación emocional|Proceso bidireccional por el que dos o más personas se influyen para regular sus emociones, de forma consciente o no.
+C|24|Efectos del trauma en el cerebro|Sobreactivación de áreas emocionales (amígdala) e hipoactivación de la corteza prefrontal; problemas de memoria por el hipocampo.
+C|25|Hipótesis sobre por qué funcionaría la EMDR|1. Los movimientos oculares bilaterales aumentan la conectividad interhemisférica.\n2. Se parecen a los del sueño REM y ayudan a integrar el recuerdo.
