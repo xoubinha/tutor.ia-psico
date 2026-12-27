@@ -87,6 +87,7 @@ main{padding-block:18px 60px}
 .map{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}.map button{width:44px;min-height:44px;padding:0;border-radius:12px}.map .has{background:var(--tb);color:var(--ti);border-color:var(--tb)}.map [aria-current]{border-color:var(--ink)}
 .score{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:end;margin:6px 0 20px}.score .num{font-size:78px;line-height:.95}
 .tb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin-top:9px;background:var(--tb);color:var(--ti);border-radius:14px;padding:11px 14px;font-weight:600}.tb .pb{grid-column:1/-1}
+.ret{margin-top:10px;font-size:15px}
 .it{border:2px solid var(--ln);border-radius:16px;padding:12px 16px 14px;margin-top:10px}.it p{white-space:pre-line}.it .a{margin:6px 0}
 .tag{background:var(--tb);color:var(--ti);border-radius:9px;padding:3px 10px;font-size:14px;font-weight:600}.card .tag{padding:0;background:none;font-size:15px}
 .filters{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin:14px 0}
@@ -105,13 +106,13 @@ const SUBJ=[
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const today=()=>{const d=new Date(Date.now()-4*36e5);return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)}; // el día cambia a las 4:00
+const today=(ms=Date.now())=>{const d=new Date(ms-4*36e5);return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)}; // el día cambia a las 4:00
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}},del(k){try{localStorage.removeItem(k)}catch{}}};
 const pl=(n,a,b)=>`${n} ${n===1?a:b}`;
 
 // ---------- Estado ----------
 let base={},prog=LS.get('psico-prog',{}),own=LS.get('psico-own',{});
-const cfg=Object.assign({subj:'fisio',sel:{},mode:'repaso',news:20,filter:'todas',rev:'hoy',why:[],n:20,exN:30,pen:true,lim:true},LS.get('psico-cfg',{}));
+const cfg=Object.assign({subj:'fisio',sel:{},mode:'repaso',news:20,filter:'todas',rev:'hoy',why:[],think:true,cap:50,n:20,exN:30,pen:true,lim:true},LS.get('psico-cfg',{}));
 let view='estudiar',ses=LS.get('psico-ses',null),ask=null,undo=null,editing=null,shown=40;
 // Qué se estudia: cfg.subs (asignaturas marcadas) y cfg.sel (temas desmarcados de cada una)
 cfg.subs??=[cfg.subj==='todas'?'fisio':cfg.subj];delete cfg.multi;delete cfg.tm;
@@ -145,28 +146,52 @@ function next(p,g){let i=p.i||0,e=p.e||2.5;
  e=Math.max(1.3,Math.min(3,e));i=Math.min(i,365);return{i,e,d:today()+i,last:g===1?0:1}}
 const ivl=i=>i<1?'ahora':i<31?pl(i,'día','días'):i<365?pl(Math.round(i/30),'mes','meses'):'1 año';
 
+// Aciertos en Test y Examen: vuelven según cómo se acertaron. b=[intervalo, facilidad, próxima fecha] de antes; t=día en que se respondió
+function sched([i0,e0,d0],w,t){let i=i0||0,e=e0||2.5;
+ if(w==='suerte'){i=1;e-=.2}else if(w==='segura'){i=i<1?7:Math.round(i*e*1.3)+1;e+=.15}
+ else if(w){i=i<1?2:Math.max(i+1,Math.round(i*1.2));e-=.15}else i=i<1?3:Math.max(i+1,Math.round(i*e));
+ i=Math.min(i,365);e=Math.max(1.3,Math.min(3,e));
+ return d0!=null&&d0>t&&(!w||w==='segura'||t+i>=d0)?{i:i0||0,e:e0||2.5,d:d0}:{i,e,d:t+i}} // si aún no tocaba, acertar no la aleja más
+// Lo acertado antes de que existiera esta programación también vuelve. No cambia m: el resultado es el mismo en todos los dispositivos
+const fixOld=()=>{for(const id in prog){const p=prog[id];if(p.last===1&&p.d==null&&p.m)Object.assign(p,sched([p.i,p.e,null],p.w,today(p.m)))}};
+const back=id=>{const p=P(id);if(p.d==null)return'';const n=p.d-today();return'Volverá en Repaso '+(n<1?'hoy':n===1?'mañana':'en '+ivl(n))+'.'};
+// Tope diario: cuenta las pendientes que ya se han resuelto hoy
+let day=LS.get('psico-day',{t:0,ids:[]});
+const markDay=id=>{const c=item(id);if(day.t!==today())day={t:today(),ids:[]};if(c&&due(c)&&!day.ids.includes(id)){day.ids.push(id);LS.set('psico-day',day)}};
+const doneToday=()=>day.t===today()?day.ids.filter(id=>{const c=item(id);return c&&!due(c)}).length:0;
+
 // ---------- Sesiones ----------
 const saveSes=()=>ses?LS.set('psico-ses',ses):LS.del('psico-ses');
 const newSes=(kind,ids,x={})=>{ses={kind,q:ids,i:0,ans:{},ord:{},show:false,t0:Date.now(),sel:null,...x};ask=null;undo=null;saveSes();render();scrollTo(0,0)};
-const reviewSet=()=>{const p=pool();if(cfg.rev==='motivo')return{d:shuffle(p.filter(byWhy)),n:[]};const d=shuffle(p.filter(due)),n=shuffle(p.filter(c=>c.r!=null&&P(c.id).d==null));return{d,n}};
+const reviewSet=()=>{const p=pool();if(cfg.rev==='motivo')return{d:shuffle(p.filter(byWhy)),n:[]};const l=shuffle(p.filter(due)).sort((a,b)=>(P(a.id).i||0)-(P(b.id).i||0)||P(a.id).d-P(b.id).d),d=shuffle(cfg.cap?l.slice(0,Math.max(0,cfg.cap-doneToday())):l),n=shuffle(p.filter(c=>c.r!=null&&P(c.id).d==null));return{d,n,all:l.length}};
 const testSet=f=>pool().filter(c=>c.a&&FIL[f][1](c));
 function start(){
  if(cfg.mode==='repaso'){const{d,n}=reviewSet();newSes('repaso',[...d,...n.slice(0,cfg.news)].map(c=>c.id),{done:0,good:0})}
  else if(cfg.mode==='test'){const l=shuffle(testSet(cfg.filter));newSes('test',l.slice(0,cfg.n||l.length).map(c=>c.id))}
  else{const l=shuffle(testSet('todas')).slice(0,cfg.exN);newSes('examen',l.map(c=>c.id),{pen:cfg.pen,end:cfg.lim?Date.now()+l.length*18e4:0})}}
 const order=id=>ses.ord[id]||(ses.ord[id]=shuffle([0,1,2]),saveSes(),ses.ord[id]);
-const record=(id,ok)=>{const p=P(id);touch(id,{n:(p.n||0)+1,k:(p.k||0)+(ok?1:0),last:ok?1:0,w:keepWhy(id,ok),...(ok?{}:{i:0,e:p.e||2.5,d:today()+1})})};
+const record=(id,ok)=>{const p=P(id),b=[p.i||0,p.e||2.5,p.d??null],w=keepWhy(id,ok);markDay(id);
+ touch(id,{n:(p.n||0)+1,k:(p.k||0)+(ok?1:0),last:ok?1:0,w,...(ok?{...sched(b,w,today()),r:[...b,today()]}:{i:0,e:p.e||2.5,d:today()+1,r:null})})};
+// Pensar antes de ver las opciones: ocultas hasta pedirlas (no en Examen)
+const hid=id=>cfg.think&&ses.kind!=='examen'&&!ses.rv?.[id];
+const reveal=()=>{(ses.rv??={})[ses.re?ses.re[0]:ses.q[ses.i]]=1;saveSes();render()};
+// Segunda vuelta: los fallos del test se repiten hasta acertarlos. No cambia la nota ni la fecha de repaso
+const fails=()=>ses.q.filter(id=>ses.ans[id]>0&&item(id));
+function second(){const f=shuffle(fails());if(ses.re||!f.length)return finish();ses.re=f;ses.rs=null;ses.t1=Date.now();f.forEach(id=>{delete ses.ord[id];if(ses.rv)delete ses.rv[id]});saveSes();render();scrollTo(0,0)}
+function nextRe(){const id=ses.re.shift();if(ses.rs!==0)ses.re.push(id);delete ses.ord[id];if(ses.rv)delete ses.rv[id];ses.rs=null;if(!ses.re.length)return finish();saveSes();render();$('#q')?.focus({preventScroll:true});scrollTo(0,0)}
 function pick(o){const id=ses.q[ses.i];
  if(ses.kind==='examen'){if(ses.ans[id]===o)delete ses.ans[id];else ses.ans[id]=o}
- else if(ses.kind==='test'){if(ses.ans[id]!=null)return;ses.ans[id]=o;record(id,o===0)}
- else{if(ses.show)return;ses.sel=o;ses.show=true;touch(id,{w:keepWhy(id,o===0)})}
+ else if(ses.re){if(ses.rs!=null||hid(ses.re[0]))return;ses.rs=o}
+ else if(ses.kind==='test'){if(ses.ans[id]!=null||hid(id))return;ses.ans[id]=o;record(id,o===0)}
+ else{if(ses.show||hid(id))return;ses.sel=o;ses.show=true;touch(id,{w:keepWhy(id,o===0)})}
  saveSes();render()}
 function grade(g){const id=ses.q[ses.i],p=P(id);undo={id,p:prog[id]?{...prog[id]}:null,s:JSON.stringify(ses)};
- touch(id,{...next(p,g),n:(p.n||0)+1,k:(p.k||0)+(g>1?1:0)});
+ markDay(id);touch(id,{...next(p,g),r:null,n:(p.n||0)+1,k:(p.k||0)+(g>1?1:0)});
+ if(ses.rv)delete ses.rv[id];
  if(g===1){const at=Math.min(ses.i+4,ses.q.length);ses.q.splice(at,0,id);delete ses.ord[id]}else ses.good++;
  ses.done++;ses.show=false;ses.sel=null;ses.i++;if(ses.i>=ses.q.length)ses.over=true;saveSes();render()}
-function goUndo(){if(!undo)return;ses=JSON.parse(undo.s);touch(undo.id,{d:null,last:null,w:null,n:0,k:0,i:0,e:2.5,...undo.p});undo=null;saveSes();render()}
-function finish(){if(ses.over)return;ses.over=true;ses.t1=Date.now();if(ses.kind==='examen')ses.q.forEach(id=>ses.ans[id]!=null&&record(id,ses.ans[id]===0));ask=null;saveSes();render();scrollTo(0,0)}
+function goUndo(){if(!undo)return;ses=JSON.parse(undo.s);touch(undo.id,{d:null,last:null,w:null,r:null,n:0,k:0,i:0,e:2.5,...undo.p});undo=null;saveSes();render()}
+function finish(){if(ses.over)return;ses.over=true;ses.t1??=Date.now();if(ses.kind==='examen')ses.q.forEach(id=>ses.ans[id]!=null&&record(id,ses.ans[id]===0));ask=null;saveSes();render();scrollTo(0,0)}
 const quit=()=>{ses=null;ask=null;saveSes();render();scrollTo(0,0)};
 
 // ---------- Vistas ----------
@@ -174,19 +199,20 @@ const hue=t=>'c'+((t-1)%11+1); // color de cada tema
 const chan=(s,t)=>{const l=all().filter(c=>c.s===s&&c.t===t),k=l.filter(c=>P(c.id).last===1).length,pc=l.length?Math.round(k/l.length*100):0,h=l.filter(due).length,on=isSel(s,t);
  return `<label class="ch ${hue(t)} ${on?'':'off'}"><input type="checkbox" id="t-${s}-${t}" data-c="topic" data-s="${s}" data-v="${t}" ${on?'checked':''}><b>${topicName(s,t)==='Tema '+t?'Tema '+t:t+'. '+esc(topicName(s,t))}${capOf(s,t)?`<small class="cap">${capOf(s,t)}</small>`:''}</b><span class="num">${pc} %</span>
  <span class="pb"><i style="width:${pc}%"></i></span><small>${h?h+' hoy':pl(l.length,'ficha','fichas')}</small></label>`};
-function home(){
+function home(){fixOld();
  const tabs=SUBJ.map(s=>{const l=all().filter(c=>c.s===s.id),h=l.filter(due).length,on=scope().includes(s.id);
-  return `<label class="sb ${on?'on':''} ${topicsOf(s.id).length?'':'no'}"><input type="checkbox" id="s-${s.id}" data-c="subj" value="${s.id}" ${on?'checked':''} ${topicsOf(s.id).length?'':'disabled'}><span><b>${s.name}</b><small>${l.length?pl(l.length,'ficha','fichas')+(h?` · ${h} para hoy`:''):'Sin apuntes todavía'}</small></span></label>`}).join('');
+  return `<label class="sb ${on?'on':''} ${topicsOf(s.id).length?'':'no'}"><input type="checkbox" id="s-${s.id}" data-c="subj" value="${s.id}" ${on?'checked':''} ${topicsOf(s.id).length?'':'disabled'}><span><b>${s.name}</b><small>${l.length?pl(l.length,'ficha','fichas')+(h?` · ${pl(h,'pendiente','pendientes')}`:''):'Sin apuntes todavía'}</small></span></label>`}).join('');
  const sc=scope(),has=sc.some(s=>topicsOf(s).length);
  const papers=sc.map(s=>{const n=SUBJ.find(x=>x.id===s).name,t=topicsOf(s);
   return `<section class="paper"><div class="row"><h2>${n}</h2><button class="txt sp" data-a="allt" data-s="${s}" data-v="1">Todos</button><button class="txt" data-a="allt" data-s="${s}" data-v="0">Ninguno</button></div>${t.map(x=>chan(s,x)).join('')}</section>`}).join('<div style="height:16px"></div>');
  const wp=pool().filter(c=>c.a),whyPick=`<div class="wp"><p class="mut">Marca uno o varios. Sin marcar ninguno, entran todos.</p>${[['ko','Falladas por'],['ok','Acertadas por']].map(([g,t])=>`<p><b>${t}</b></p><div class="chips">${Object.entries(WHY[g]).map(([k,x])=>`<button class="chip" id="w-${k}" data-a="whyf" data-v="${k}" aria-pressed="${cfg.why.includes(k)}">${x} <b>${wp.filter(c=>P(c.id).w===k).length}</b></button>`).join('')}</div>`).join('')}</div>`;
- const {d,n}=reviewSet(),m=cfg.mode;let body,dis,lab;
+ const {d,n,all:tot}=reviewSet(),m=cfg.mode;let body,dis,lab;
+ const think=`<label class="ck" style="margin-top:10px"><input type="checkbox" id="think" data-c="think" ${cfg.think?'checked':''}>Pensar antes de ver las opciones</label>`;
  const sel=(id,v,o)=>`<select id="${id}" data-c="${id}">${o.map(([a,b])=>`<option value="${a}" ${a==v?'selected':''}>${b}</option>`).join('')}</select>`;
- if(m==='repaso'){const k=d.length+Math.min(n.length,cfg.news);dis=!k;lab=k?`Repasar ${pl(k,'ficha','fichas')}`:cfg.rev==='motivo'?'Aún no hay preguntas con ese motivo':'Nada pendiente en estos temas';
-  body=`<h2>Repaso espaciado</h2><p class="mut">Piensas la respuesta, le das la vuelta y dices cómo te ha ido. Lo que te cuesta vuelve antes.</p><div class="opts" role="radiogroup" aria-label="Qué repasar"><label><input type="radio" name="rev" id="r-hoy" data-c="rev" value="hoy" ${cfg.rev==='hoy'?'checked':''}>Lo que toca hoy</label><label><input type="radio" name="rev" id="r-motivo" data-c="rev" value="motivo" ${cfg.rev==='motivo'?'checked':''}>Preguntas por motivo</label></div>${cfg.rev==='motivo'?whyPick:`<div class="opts"><label>Para hoy<span class="num">${d.length}</span></label><label>Nuevas sin ver<span class="num">${n.length}</span></label></div><label class="fld"><span>Tarjetas nuevas en esta sesión</span>${sel('news',cfg.news,[[0,'Ninguna, solo las pendientes'],[10,'10'],[20,'20'],[30,'30'],[50,'50']])}</label>`}`}
+ if(m==='repaso'){const k=d.length+Math.min(n.length,cfg.news);dis=!k;lab=k?`Repasar ${pl(k,'ficha','fichas')}`:cfg.rev==='motivo'?'Aún no hay preguntas con ese motivo':tot?'Ya has hecho las de hoy':'Nada pendiente en estos temas';
+  body=`<h2>Repaso espaciado</h2><p class="mut">Piensas la respuesta, le das la vuelta y dices cómo te ha ido. Lo que te cuesta vuelve antes.</p><div class="opts" role="radiogroup" aria-label="Qué repasar"><label><input type="radio" name="rev" id="r-hoy" data-c="rev" value="hoy" ${cfg.rev==='hoy'?'checked':''}>Lo que toca hoy</label><label><input type="radio" name="rev" id="r-motivo" data-c="rev" value="motivo" ${cfg.rev==='motivo'?'checked':''}>Preguntas por motivo</label></div>${cfg.rev==='motivo'?whyPick:`<div class="opts"><label>Para hoy<span class="num">${d.length}</span></label>${tot>d.length?`<label>Para otros días, por el tope<span class="num">${tot-d.length}</span></label>`:''}<label>Nuevas sin ver<span class="num">${n.length}</span></label></div><label class="fld"><span>Tarjetas nuevas en esta sesión</span>${sel('news',cfg.news,[[0,'Ninguna, solo las pendientes'],[10,'10'],[20,'20'],[30,'30'],[50,'50']])}</label><label class="fld"><span>Pendientes como máximo al día</span>${sel('cap',cfg.cap,[[20,'20'],[30,'30'],[50,'50'],[100,'100'],[0,'Sin tope']])}</label>`}${think}`}
  else if(m==='test'){const k=testSet(cfg.filter).length,q=Math.min(k,cfg.n||k);dis=!k;lab=k?`Empezar test de ${pl(q,'pregunta','preguntas')}`:'No hay preguntas con este filtro';
-  body=`<h2>Test con corrección</h2><p class="mut">Tres opciones. Ves la solución y la explicación al momento.</p><div class="opts" role="radiogroup" aria-label="Qué preguntas">${Object.entries(FIL).filter(([f])=>f!=='examen'||cfg.filter===f||testSet(f).length).map(([f,x])=>`<label><input type="radio" name="fil" id="f-${f}" data-c="filter" value="${f}" ${cfg.filter===f?'checked':''}>${x[0]}<span class="num">${testSet(f).length}</span></label>`).join('')}</div>${cfg.filter==='motivo'?whyPick:''}<label class="fld"><span>Número de preguntas</span>${sel('n',cfg.n,[[10,'10'],[20,'20'],[30,'30'],[50,'50'],[0,'Todas']])}</label>`}
+  body=`<h2>Test con corrección</h2><p class="mut">Ves la solución al momento. Al final repites las que falles, sin que cambie la nota.</p><div class="opts" role="radiogroup" aria-label="Qué preguntas">${Object.entries(FIL).filter(([f])=>f!=='examen'||cfg.filter===f||testSet(f).length).map(([f,x])=>`<label><input type="radio" name="fil" id="f-${f}" data-c="filter" value="${f}" ${cfg.filter===f?'checked':''}>${x[0]}<span class="num">${testSet(f).length}</span></label>`).join('')}</div>${cfg.filter==='motivo'?whyPick:''}<label class="fld"><span>Número de preguntas</span>${sel('n',cfg.n,[[10,'10'],[20,'20'],[30,'30'],[50,'50'],[0,'Todas']])}</label>${think}`}
  else{const k=Math.min(testSet('todas').length,cfg.exN);dis=!k;lab=k?`Empezar examen de ${pl(k,'pregunta','preguntas')}`:'No hay preguntas en estos temas';
   body=`<h2>Simulacro de examen</h2><p class="mut">Sin pistas hasta entregar. Puedes saltar preguntas, cambiarlas o dejarlas en blanco.</p><label class="fld"><span>Número de preguntas</span>${sel('exN',cfg.exN,[[10,'10'],[20,'20'],[30,'30'],[60,'60']])}</label><label class="ck" style="margin-top:10px"><input type="checkbox" id="pen" data-c="pen" ${cfg.pen?'checked':''}>Cada error resta medio acierto</label><label class="ck"><input type="checkbox" id="lim" data-c="lim" ${cfg.lim?'checked':''}>Límite de tiempo: ${k*3} minutos</label>`}
  const none=has&&!sc.some(s=>topicsOf(s).some(t=>isSel(s,t)));
@@ -196,24 +222,28 @@ function home(){
 const src=c=>`${scope().length>1?SUBJ.find(s=>s.id===c.s).name+' · ':''}Tema ${c.t}${topicName(c.s,c.t)==='Tema '+c.t?'':', '+esc(topicName(c.s,c.t))}${c.f?' · '+esc(c.f):c.p?` · apuntes, pág. ${c.p} del tema`:''}${c.x!=null?` · <b>Pregunta de examen${c.x?' '+c.x:''}</b>`:''}`;
 const bm=id=>`<button class="txt" data-a="book" data-v="${esc(id)}" aria-pressed="${!!P(id).b}">${P(id).b?'★ Guardada':'☆ Guardar'}</button>`;
 const opts=(c,sel,rev)=>order(c.id).map((o,i)=>{const k=rev&&o===0?'ok':rev&&o===sel?'ko':!rev&&o===sel?'sel':'';return `<button class="op ${k}" data-a="pick" data-v="${o}" ${rev?'disabled':''} ${!rev?`aria-pressed="${o===sel}"`:''}><b>${'abc'[i]})</b><span>${esc(c.a[o])}</span>${rev&&o===0?'<em>Correcta</em>':rev&&o===sel?'<em>Tu respuesta</em>':''}</button>`}).join('');
-const whyBox=(id,ok)=>`<div class="wb" role="group" aria-label="${ok?'Cómo la has acertado':'Por qué fallaste'}"><p><b>${ok?'¿Cómo la has acertado?':'¿Qué ha pasado? ¿Por qué fallaste?'}</b></p><div class="chips">${Object.entries(WHY[ok?'ok':'ko']).map(([k,n])=>`<button class="chip" data-a="why" data-v="${k}" data-q="${esc(id)}" aria-pressed="${P(id).w===k}">${n}</button>`).join('')}</div></div>`;
+const whyBox=(id,ok)=>`<div class="wb" role="group" aria-label="${ok?'Cómo la has acertado':'Por qué fallaste'}"><p><b>${ok?'¿Cómo la has acertado?':'¿Qué ha pasado? ¿Por qué fallaste?'}</b></p><div class="chips">${Object.entries(WHY[ok?'ok':'ko']).map(([k,n])=>`<button class="chip" data-a="why" data-v="${k}" data-q="${esc(id)}" aria-pressed="${P(id).w===k}">${n}</button>`).join('')}</div>${ses?.kind==='repaso'?'':`<p class="ret" role="status">${back(id)}</p>`}</div>`;
 const why=c=>`<div class="why" aria-live="polite"><p>${esc(c.e||'')}</p></div>`;
 function session(){
  if(ses.over)return result();
  while(ses.i<ses.q.length&&!item(ses.q[ses.i]))ses.q.splice(ses.i,1);
  if(!ses.q.length)return quit();if(ses.i>=ses.q.length){ses.over=true;return result()}
- const id=ses.q[ses.i],c=item(id),k=ses.kind,N=ses.q.length;let body,foot='';
- if(k==='repaso'){const g=['Otra vez','Difícil','Bien','Fácil'],bad=c.a&&ses.sel!==0;
-  body=(c.a?opts(c,ses.sel,ses.show)+(ses.show?why(c)+whyBox(id,ses.sel===0):''):ses.show?`<div class="back" aria-live="polite">${esc(c.r)}</div>`:'')+
+ if(ses.re&&!ses.re.length)return finish();
+ const id=ses.re?ses.re[0]:ses.q[ses.i],c=item(id),k=ses.kind,N=ses.q.length;let body,foot='';if(ses.re&&!c)return finish();
+ const see='<button class="go" style="width:100%;min-height:56px" data-a="reveal" id="reveal">Ver opciones</button>';
+ if(ses.re){const s=ses.rs,v=s!=null;body=!v&&hid(id)?see:opts(c,s,v)+(v?why(c):'');
+  foot='<button class="txt" data-a="end">Dejarlo y ver el resultado</button>'+(v?`<button class="go" data-a="nextre">${s===0&&ses.re.length===1?'Ver resultado':'Siguiente'}</button>`:'')}
+ else if(k==='repaso'){const g=['Otra vez','Difícil','Bien','Fácil'],bad=c.a&&ses.sel!==0;
+  body=(c.a&&!ses.show&&hid(id)?see:c.a?opts(c,ses.sel,ses.show)+(ses.show?why(c)+whyBox(id,ses.sel===0):''):ses.show?`<div class="back" aria-live="polite">${esc(c.r)}</div>`:'')+
    (ses.show?`<div class="grades" ${bad?'style="grid-template-columns:1fr"':''}>${g.map((x,i)=>bad&&i?'':`<button data-a="grade" data-v="${i+1}">${x}<small>${ivl(next(P(id),i+1).i)}</small></button>`).join('')}</div>`:c.a?'':`<button class="go" style="width:100%;min-height:56px" data-a="flip" id="flip">Ver respuesta</button>`);
   foot=undo?'<button class="txt" data-a="undo">Deshacer la anterior</button>':''}
- else if(k==='test'){const s=ses.ans[id],r=s!=null;body=opts(c,s,r)+(r?why(c)+whyBox(id,s===0):'');foot=`${ses.i?'<button data-a="go" data-v="-1">Anterior</button>':''}<button class="go" data-a="${ses.i+1<N?'go':'finish'}" data-v="1">${ses.i+1<N?(r?'Siguiente':'Saltar'):'Ver resultado'}</button>`}
+ else if(k==='test'){const s=ses.ans[id],r=s!=null,f=fails().length;body=!r&&hid(id)?see:opts(c,s,r)+(r?why(c)+whyBox(id,s===0):'');foot=`${ses.i?'<button data-a="go" data-v="-1">Anterior</button>':''}<button class="go" data-a="${ses.i+1<N?'go':'second'}" data-v="1">${ses.i+1<N?(r?'Siguiente':'Saltar'):f?`Repetir ${pl(f,'fallo','fallos')}`:'Ver resultado'}</button>`}
  else{const s=ses.ans[id];body=opts(c,s,false);const bl=N-Object.keys(ses.ans).length;
   foot=`<button data-a="go" data-v="-1" ${ses.i?'':'disabled'}>Anterior</button><button data-a="go" data-v="1" ${ses.i+1<N?'':'disabled'}>Siguiente</button><button class="go" data-a="ask" data-v="end">Entregar</button>`+(ask==='end'?`<div class="ask" style="width:100%"><p>${bl?`Te ${bl===1?'queda':'quedan'} ${bl} sin responder. `:''}¿Entregar el examen?</p><div class="row" style="margin-top:10px"><button class="go" style="margin:0" data-a="finish">Sí, entregar</button><button class="txt" data-a="noask">Seguir</button></div></div>`:'')}
  const ok=ses.q.filter(x=>ses.ans[x]===0).length,ans=Object.keys(ses.ans).length;
- app.innerHTML=`<div class="ses"><div class="row"><button data-a="${k==='examen'?'ask':'quit'}" data-v="quit">Salir</button><span class="num">${k==='repaso'?`Quedan ${N-ses.i}`:`${ses.i+1} de ${N}`}</span><span class="sp">${k==='test'?`${ok} bien · ${ans-ok} mal`:k==='examen'&&ses.end?'<span id="clock" class="num"></span>':''}</span></div>
+ app.innerHTML=`<div class="ses"><div class="row"><button data-a="${k==='examen'?'ask':'quit'}" data-v="quit">Salir</button><span class="num">${ses.re?`Segunda vuelta: ${ses.re.length===1?'queda':'quedan'} ${ses.re.length}`:k==='repaso'?`Quedan ${N-ses.i}`:`${ses.i+1} de ${N}`}</span><span class="sp">${ses.re?'':k==='test'?`${ok} bien · ${ans-ok} mal`:k==='examen'&&ses.end?'<span id="clock" class="num"></span>':''}</span></div>
  ${ask==='quit'?`<div class="ask"><p>Si sales ahora, este examen no se corrige ni cuenta.</p><div class="row" style="margin-top:10px"><button data-a="quit">Salir sin entregar</button><button class="txt" data-a="noask">Seguir</button></div></div>`:''}
- <div class="bar"><i style="width:${(k==='repaso'?ses.i:k==='test'?ans:ses.i+1)/N*100}%"></i></div>
+ <div class="bar"><i style="width:${ses.re?(1-ses.re.length/fails().length)*100:(k==='repaso'?ses.i:k==='test'?ans:ses.i+1)/N*100}%"></i></div>
  <article class="card ${hue(c.t)}"><div class="row"><span class="tag ${hue(c.t)}">${src(c)}</span><span class="sp"></span>${bm(id)}</div><h2 id="q" tabindex="-1">${esc(c.q)}</h2>${body}</article><div class="foot">${foot}</div>
  ${k==='examen'?`<div class="map" aria-label="Ir a una pregunta">${ses.q.map((x,i)=>`<button data-a="jump" data-v="${i}" class="${hue(item(x)?.t||1)} ${ses.ans[x]!=null?'has':''}" ${i===ses.i?'aria-current="true"':''}>${i+1}</button>`).join('')}</div>`:''}</div>`;tick()}
 function result(){
@@ -277,30 +307,31 @@ const A={
  markall:()=>{scope().forEach(s=>cfg.sel[s]=[]);saveCfg();render()},
  pick:v=>pick(+v),flip:()=>{ses.show=true;saveSes();render()},grade:v=>grade(+v),undo:goUndo,
  go:v=>{ses.i=Math.max(0,Math.min(ses.q.length-1,ses.i+ +v));ask=null;saveSes();render();$('#q')?.focus({preventScroll:true});scrollTo(0,0)},jump:v=>{ses.i=+v;saveSes();render()},
- finish,quit,ask:v=>{ask=v;render()},noask:()=>{ask=null;render()},
+ finish,second,end:finish,nextre:nextRe,reveal,quit,ask:v=>{ask=v;render()},noask:()=>{ask=null;render()},
  retry:()=>newSes('test',shuffle(ses.q.filter(id=>item(id)&&ses.ans[id]!==0))),
- reset:()=>{pool().forEach(c=>prog[c.id]&&touch(c.id,{d:null,last:null,w:null,n:0,k:0,i:0,e:2.5}));ask=null;render()},
- why:(v,b)=>{const id=b.dataset.q,w=P(id).w===v?null:v;touch(id,{w});b.closest('.chips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===w))},
+ reset:()=>{pool().forEach(c=>prog[c.id]&&touch(c.id,{d:null,last:null,w:null,r:null,n:0,k:0,i:0,e:2.5}));ask=null;render()},
+ why:(v,b)=>{const id=b.dataset.q,w=P(id).w===v?null:v;const p=P(id),r=p.r,re=r&&ses?.kind!=='repaso';touch(id,{w,...(re?sched(r,w,r[3]):{})});const m=b.closest('.wb').querySelector('.ret');if(m)m.textContent=back(id);b.closest('.chips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===w))},
  whyf:v=>{cfg.why=cfg.why.includes(v)?cfg.why.filter(x=>x!==v):[...cfg.why,v];saveCfg();render()},
  book:v=>{touch(v,{b:!P(v).b});document.querySelectorAll(`[data-a=book][data-v="${CSS.escape(v)}"]`).forEach(b=>b.outerHTML=bm(v))},
  edit:v=>{editing=v;bank();$('#add').scrollIntoView();},noedit:()=>{editing=null;bank()},
  del:v=>{if(ask!==v){ask=v;list();return}ask=null;saveOwn({id:v,s:own[v].s,t:own[v].t,del:true});list()},more:()=>{shown+=60;list()},bulk};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const id=b.id,a=b.dataset.a,v=b.dataset.v;A[a](v,b);
- if(!document.contains(b)){const n=id?document.getElementById(id):document.querySelector(`[data-a="${a}"]${v!=null?`[data-v="${CSS.escape(v)}"]`:''}:not(:disabled)`);(n||$('.grades button:nth-child(3)')||$('.foot .go')||$('#flip'))?.focus({preventScroll:true})}});
+ if(!document.contains(b)){const n=id?document.getElementById(id):document.querySelector(`[data-a="${a}"]${v!=null?`[data-v="${CSS.escape(v)}"]`:''}:not(:disabled)`);(n||(a==='reveal'&&$('.op'))||$('.grades button:nth-child(3)')||$('.foot .go')||$('#flip'))?.focus({preventScroll:true})}});
 document.addEventListener('change',e=>{const t=e.target,k=t.dataset.c;if(t.id==='bkf'){t.files[0]?.text().then(restore);return}if(!k)return;
  if(k==='subj'){cfg.subs=t.checked?[...cfg.subs,t.value]:cfg.subs.filter(x=>x!==t.value);if(t.checked){bf.s=t.value;bf.t=''}if(cfg.filter==='examen'&&!testSet('examen').length)cfg.filter='todas'}
  else if(k==='topic'){const s=t.dataset.s,l=new Set(cfg.sel[s]||[]);t.checked?l.delete(+t.dataset.v):l.add(+t.dataset.v);cfg.sel[s]=[...l]}
- else if(k==='filter')cfg.filter=t.value;else if(k==='rev')cfg.rev=t.value;else if(k==='pen'||k==='lim')cfg[k]=t.checked;else if(['news','n','exN'].includes(k))cfg[k]=+t.value;
+ else if(k==='filter')cfg.filter=t.value;else if(k==='rev')cfg.rev=t.value;else if(k==='pen'||k==='lim'||k==='think')cfg[k]=t.checked;else if(['news','cap','n','exN'].includes(k))cfg[k]=+t.value;
  else if(k==='fk'){$('#ftest').hidden=t.value!=='test';return}
  else{shown=40;bf[k[1]]=t.value;if(k==='bs')bf.t='';if(k==='bs')bank();else list();return}
  saveCfg();render();document.getElementById(t.id)?.focus({preventScroll:true})});
 document.addEventListener('input',e=>{if(e.target.id==='bx'){bf.x=e.target.value;shown=40;list()}else if(e.target.closest('#fm')&&!editing)LS.set('psico-draft',draft())});
 document.addEventListener('submit',e=>e.target.id==='fm'&&submit(e));
 document.addEventListener('keydown',e=>{if(!ses||ses.over||e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
- const c=item(ses.q[ses.i]),k=e.key.toLowerCase(),n='abc'.includes(k)?'abc'.indexOf(k):'123'.includes(k)?+k-1:-1;
+ const c=item(ses.re?ses.re[0]:ses.q[ses.i]),k=e.key.toLowerCase(),n='abc'.includes(k)?'abc'.indexOf(k):'123'.includes(k)?+k-1:-1;
+ if($('#reveal')){if((k===' '||k==='enter')&&e.target.tagName!=='BUTTON'){e.preventDefault();reveal();return}if(n>=0)return}
  if(ses.kind==='repaso'){if(ses.show){if('1234'.includes(k)&&document.querySelector(`[data-a=grade][data-v="${k}"]`)){e.preventDefault();grade(+k)}return}if(!c.a){if(k===' '||k==='enter'){e.preventDefault();A.flip()}return}}
  if(n>=0&&c.a){e.preventDefault();pick(order(c.id)[n])}
- else if(k==='arrowright'&&ses.i+1<ses.q.length&&ses.kind!=='repaso')A.go(1);else if(k==='arrowleft'&&ses.kind!=='repaso')A.go(-1);else if(k==='g')A.book(c.id)});
+ else if(ses.re){if(k==='arrowright'&&ses.rs!=null)nextRe()}else if(k==='arrowright'&&ses.i+1<ses.q.length&&ses.kind!=='repaso')A.go(1);else if(k==='arrowleft'&&ses.kind!=='repaso')A.go(-1);else if(k==='g')A.book(c.id)});
 const route=()=>{const h=location.hash.slice(1);if((h==='banco'||h==='estudiar')&&h!==view)A.nav(h)};addEventListener('hashchange',route);
 navigator.storage?.persist?.();navigator.serviceWorker?.register('sw.js').catch(()=>{});
 

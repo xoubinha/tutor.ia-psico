@@ -20,6 +20,14 @@ En el repo: **Settings → Pages → Deploy from a branch → `main` y `/ (root)
 
 Se guarda en el navegador de cada dispositivo. Para pasarlo a otro, usa **Copia de seguridad del progreso**, al final de la pantalla Estudiar.
 
+## Cómo decide qué repetir
+
+Se basa en la práctica de recuperación: recordar varias veces, con descanso entre medias, fija más que releer.
+
+- **Aciertos** en Test y Examen: la primera vez vuelven en Repaso a los 3 días. Si marcas «Suerte», mañana; con «Intuición», «Descarte» o «La sé poco», en 2 días; con «La sé 100 %», en 7. Después, cada vez más tarde.
+- **Fallos:** vuelven al día siguiente y, en Test, se repiten al final de la sesión hasta acertarlos.
+- **Tope diario:** el máximo de pendientes por día se elige en Repaso. Van primero las que peor llevas.
+
 ## Añadir o corregir preguntas
 
 1. Edita `content/<asignatura>/<tema>.txt`. El formato está explicado en `scripts/build.py`.
